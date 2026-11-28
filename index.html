@@ -382,9 +382,6 @@ dialog::backdrop{background:var(--scrim);-webkit-backdrop-filter:blur(3px);backd
 #linkDialog h2{font-size:17px;margin-bottom:12px}
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--surface-2);border:1px solid var(--line-2);padding:10px 18px;border-radius:9px;z-index:130;max-width:90vw;font-weight:600}
 footer{border-top:1px solid var(--line);padding:22px 0 calc(22px + env(safe-area-inset-bottom));color:var(--text-3);font-size:12.5px}
-footer .langs{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:10px}
-footer .langs button{background:none;border:0;padding:2px 0;color:var(--text-2);cursor:pointer}
-footer .langs button[aria-current=true]{color:var(--text);text-decoration:underline;text-underline-offset:4px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media(forced-colors:active){.wk i,.st i,.meter span,.key i{forced-color-adjust:none}}
 </style>
@@ -410,7 +407,7 @@ footer .langs button[aria-current=true]{color:var(--text);text-decoration:underl
 <div class="wrap event-bar" id="eventBar"></div>
 <nav class="tabs-bar" aria-label="VS"><div class="wrap"><div id="viewTabs" class="tabs" role="tablist"></div></div></nav>
 <main id="main" class="wrap" tabindex="-1"><div id="view" role="tabpanel" aria-live="polite"></div></main>
-<footer><div class="wrap"><span data-i18n="footer"></span> <a id="repoLink" href="https://github.com/JeffxLabs">JeffxLabs</a> · <a href="https://jeffxlabs.github.io/ZR-S117-Capitol/">S117 Capitol Intel</a><div class="langs" id="footerLangs"></div></div></footer>
+<footer><div class="wrap"><span data-i18n="footer"></span> <a id="repoLink" href="https://github.com/JeffxLabs">JeffxLabs</a> · <a href="https://jeffxlabs.github.io/ZR-S117-Capitol/">S117 Capitol Intel</a></div></footer>
 <dialog id="profile" aria-labelledby="profileTitle"><div id="profileBody"></div></dialog>
 <dialog id="linkDialog" aria-labelledby="linkTitle"><h2 id="linkTitle" data-i18n="copy_manual"></h2><input id="linkText" class="input" readonly style="width:100%"><p></p><button id="closeLink" class="btn" data-i18n="close"></button></dialog>
 <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
@@ -469,7 +466,6 @@ function chrome(){
   $('#weekSelect').value=state.week||'';
   $('#viewTabs').innerHTML=VIEWS.map(v=>`<button type="button" class="tab" id="tab-${v}" role="tab" aria-controls="view" aria-selected="${v===state.view}" tabindex="${v===state.view?0:-1}" data-view="${v}">${esc(viewLabel(v))}</button>`).join('');
   $('#view').setAttribute('aria-labelledby','tab-'+state.view);
-  $('#footerLangs').innerHTML=Object.entries(window.LANG_NAMES||{}).map(([k,name])=>`<button type="button" data-lang="${k}" lang="${k}" aria-current="${k===lang}">${esc(name)}</button>`).join('');
   measureHeader();
 }
 
@@ -841,7 +837,6 @@ document.addEventListener('click',e=>{if(!e.target.closest('.search')){$('#searc
   else if(b.dataset.player){$('#searchResults').hidden=true;$('#globalSearch').setAttribute('aria-expanded','false');openProfile(b.dataset.player)}
   else if(b.dataset.sort){state.direction=state.sort===b.dataset.sort?-state.direction:(['player','alliance_rank','balance'].includes(b.dataset.sort)?1:-1);state.sort=b.dataset.sort;rosterUpdate();document.querySelector('[data-sort="'+state.sort+'"]')?.focus()}
   else if(b.dataset.recFilter){state.recFilter=b.dataset.recFilter;document.querySelectorAll('[data-rec-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));rosterUpdate()}
-  else if(b.dataset.lang){lang=b.dataset.lang;persist('p1mp.lang',lang);render()}
   else if(b.dataset.download)download(b.dataset.download,b.dataset.format);else if(b.id==='closeProfile')closeProfile();else if(b.id==='retry')render()});
 function closeProfileIfOpen(){if($('#profile').open)closeProfile()}
 document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const el=e.target.closest?.('button')?null:e.target.closest?.('[data-tip]');if(el)showTip(el,e.clientX,e.clientY);else if(tipFor)hideTip()});
