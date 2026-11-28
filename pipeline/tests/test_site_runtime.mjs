@@ -120,6 +120,8 @@ for (const lang of Object.keys(h.context.window.I18N)) {
     await T.render();
     assert.ok(node('#view').innerHTML.length > 100, `${lang}.${view} did not render`);
     assert.equal(node('#view').attributes['aria-busy'], 'false');
+    assert.doesNotMatch(node('#view').innerHTML, /class="view-h"|<h1\b/, 'Panel must not repeat the tab heading');
+    assert.equal(node('#view').attributes['aria-labelledby'], `tab-${view}`);
     combinations++;
   }
 }
@@ -152,6 +154,17 @@ for (const h of earned.byBadge.six_for_six || []) assert.equal(original.members.
 for (const h of earned.byBadge.photo_finish || []) { const p = original.members.find(x => x.key === h.key); assert.ok(p.weekly_points >= quota && p.weekly_points < quota * 1.05); }
 for (const h of earned.byBadge.server_top10 || []) assert.ok(original.members.find(p => p.key === h.key).weekly_rank <= 10);
 assert.ok(!earned.byBadge.comeback && !earned.byBadge.personal_best, 'First tracked week has no week-over-week badges');
+const awardsOverview = T.overview();
+const presentedIds = [...awardsOverview.matchAll(/data-award="([a-z0-9_]+)"/g)].map(m=>m[1]);
+assert.deepEqual(presentedIds.sort(), Object.keys(earned.byBadge).sort(), 'Highlights and catalog together must contain every earned award exactly once');
+const highlights=awardsOverview.split('<details class="award-catalog">')[0];
+assert.equal(highlights.match(/data-award="/g).length, 3);
+assert.doesNotMatch(highlights, /data-award="unstoppable"/);
+if(earned.byBadge.ten_times) assert.match(highlights, /data-award="ten_times"/);
+const attendance = awardsOverview.match(/data-award="six_for_six"[\s\S]*?<\/details>/)?.[0];
+assert.ok(earned.byBadge.six_for_six.length > 20, 'Fixture should exercise an originally hidden award list');
+assert.match(attendance, /<details class="b-more">/);
+assert.equal([...attendance.matchAll(/data-player="/g)].length, earned.byBadge.six_for_six.length, 'Every recipient must be available, including for large awards');
 Object.assign(T.state, { tab: 'week', side: 'home', query: '' });
 assert.ok(T.visibleBoard().every(row => row.alliance_tag === original.summary.home.tag));
 
@@ -160,13 +173,40 @@ T.setData(synthetic); T.state.week = synthetic.summary.id; T.state.view = 'overv
 const overview = T.overview();
 T.eventBar();
 const eventBar = node('#eventBar').innerHTML;
-assert.match(overview, /class="score num">2 : 7<\/div>/);
+assert.match(eventBar, /class="score num">2 : 7<\/span>/);
+assert.doesNotMatch(overview, /class="(?:score num|team-name)/, 'Do not repeat the matchup below the header');
 assert.ok(eventBar.includes(T.t('in_progress')) && overview.includes(T.t('leading')));
-assert.ok(!overview.includes('class="score num">6 : 7'));
-assert.ok(eventBar.includes('Snapshot: ') && eventBar.includes('server time (UTC−2)'), 'Week header must render snapshot window with server time');
+assert.match(overview, /data-view="leaderboards" data-board="sat"/);
+assert.ok(overview.includes(T.t('provisional_short')));
+assert.ok(!eventBar.includes('class="score num">6 : 7'));
+assert.ok(eventBar.includes('>Snapshot: ~16:00 (UTC-2)</span>'), 'Show the rounded capture hour with a visible label');
+const savedTime=synthetic.summary.captured_at_server;
+synthetic.summary.captured_at_server='2099-10-03T01:55:00Z'; T.eventBar();
+assert.ok(node('#eventBar').innerHTML.includes('>Snapshot: ~00:00 (UTC-2)</span>'), 'Rounded midnight uses 00:00, not 24:00');
+synthetic.summary.captured_at_server=savedTime; T.eventBar();
+assert.ok(!eventBar.includes('server time') && !eventBar.includes('to clinch'));
 T.state.view = 'leaderboards'; T.state.tab = 'week';
 const boards = T.leaderboards();
-assert.ok(boards.includes('Snapshot') && boards.includes('server time'), 'Leaderboards must render snapshot time for current tab');
+assert.match(boards, />Snapshot: ~\d{2}:00 \(UTC-2\)<\/span>/, 'Board badge shows its own 24-hour capture hour');
+const partial = JSON.parse(JSON.stringify(synthetic));
+partial.boards.sat = [];
+partial.summary.stages.find(s=>s.day==='sat').status='pending';
+partial.boards.week.forEach(row => { row.raw = 'synthesized_from_days'; });
+delete partial.summary.snapshots.week;
+delete partial.summary.snapshots.sat;
+T.setData(partial);
+const unplayed=T.overview().match(/class="day-cell not-started"[\s\S]*?<\/span><\/div><\/div>/)?.[0];
+assert.ok(unplayed && unplayed.includes(T.t('pending')));
+assert.doesNotMatch(unplayed, /class="(?:dc-vals|meter thin|dc-mvp ellipsis)"/, 'Pending stages must not show a false points split or MVP');
+assert.ok(T.leaderboards().includes(T.t('derived_board')), 'Calculated weekly board must be labeled');
+const capturePage = T.dataView();
+assert.ok(capturePage.includes(T.t('derived_checksum')), 'Calculated totals must not be presented as independently verified');
+assert.match(capturePage, /data-download="mon"[\s\S]*data-download="week"/);
+assert.doesNotMatch(capturePage, /data-download="sat"/, 'Unavailable boards must not offer empty downloads');
+T.state.tab = 'sat';
+assert.ok(T.leaderboards().includes(T.t('not_captured_short')));
+assert.doesNotMatch(T.leaderboards(), /data-download=/);
+T.setData(synthetic); T.state.tab = 'week';
 const tied = { ...synthetic.summary.stages.at(-1), home_points: 10, opp_points: 10 };
 synthetic.summary.leading_live.sat = 'tie';
 assert.ok(T.statusStage(tied).includes(T.t('undecided')));
@@ -188,9 +228,9 @@ nineFour.summary.score = { home: 9, opp: 4 };
 nineFour.summary.decided = 'home';
 nineFour.summary.stages.forEach(s => { s.status = 'final'; s.winner = s.day === 'sat' ? 'opp' : 'home'; });
 T.setData(nineFour); T.state.week = nineFour.summary.id; T.state.view = 'overview';
-const nineFourOverview = T.overview(); T.eventBar();
-assert.match(nineFourOverview, /class="score num">9 : 4<\/div>/, 'Scoreboard must show the 9:4 daily-wins total');
-assert.ok(node('#eventBar').innerHTML.includes(T.t('won_by', { name: `[${nineFour.summary.home.tag}] ${nineFour.summary.home.name}` })));
+T.eventBar();
+assert.match(node('#eventBar').innerHTML, /class="score num">9 : 4<\/span>/, 'Header must show the 9:4 daily-wins total');
+assert.ok(node('#eventBar').innerHTML.includes(T.t('won_by', { name: `[${nineFour.summary.home.tag}]` })));
 T.setData(synthetic); T.state.week = synthetic.summary.id;
 
 // Missing-current-player profiles must label their source week and preserve history.
@@ -209,13 +249,13 @@ assert.equal(deep.T.state.view, 'leaderboards'); assert.equal(deep.T.state.tab, 
 assert.equal(deep.T.state.player, h.absent.key); assert.equal(deep.T.getLang(), 'fr');
 assert.equal(deep.document.documentElement.dataset.theme, 'light');
 await deep.T.render(); deep.T.sync();
-assert.ok(deep.node('#view').innerHTML.includes('Instantané') && deep.node('#view').innerHTML.includes('heure serveur'), 'French leaderboards must render snapshot in French');
+assert.ok(deep.node('#view').innerHTML.includes('Instantané') && deep.node('#view').innerHTML.includes('(UTC-2)'), 'French board snapshot stays labeled and compact');
 for (const [key, value] of Object.entries({ week: original.summary.id, view: 'leaderboards', tab: 'thu', player: h.absent.key, lang: 'fr', theme: 'light' })) {
   assert.equal(new URL(deep.location.href).searchParams.get(key), value, `Deep link ${key}`);
 }
 deep.T.state.view = 'overview';
 await deep.T.render();
-assert.ok(deep.node('#eventBar').innerHTML.includes('Instantané :') && deep.node('#eventBar').innerHTML.includes('heure serveur (UTC−2)'), 'French week header must render snapshot in French');
+assert.ok(deep.node('#eventBar').innerHTML.includes('Instantané') && deep.node('#eventBar').innerHTML.includes('(UTC-2)'), 'French week snapshot stays labeled and compact');
 deep.node('#themeToggle').events.get('click')();
 assert.equal(deep.store.get('p1mp.theme'), 'dark');
 assert.equal(new URL(deep.location.href).searchParams.get('theme'), 'dark');
