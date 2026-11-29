@@ -10,12 +10,15 @@
     "name": "Soldiers",
     "server": ""
   },
-  "status": "in_progress",
-  "live_tabs": [],
-  "captured_at_server": "2026-11-28T07:06:39-02:00",
+  "status": "final",
+  "live_tabs": [
+    "sat",
+    "week"
+  ],
+  "captured_at_server": "2026-11-28T23:57:57-02:00",
   "capture_window_server": [
     "2026-11-24T07:02:06-02:00",
-    "2026-11-28T07:06:39-02:00"
+    "2026-11-28T23:57:57-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -43,29 +46,39 @@
       "at": "2026-11-28T07:06:39-02:00",
       "source": "screenshots",
       "approximate": false
+    },
+    "sat": {
+      "at": "2026-11-28T23:57:57-02:00",
+      "source": "screenshots",
+      "approximate": false
+    },
+    "week": {
+      "at": "2026-11-28T23:57:02-02:00",
+      "source": "screenshots",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 9
+    "opp": 13
   },
-  "wins_remaining": 4,
+  "wins_remaining": 0,
   "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 2437913440,
-    "opp": 2723653180
+    "home": 2618232875,
+    "opp": 2958050631
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 73,
-    "near": 4,
-    "below": 18,
-    "members": 95,
-    "left": 0
+    "met": 77,
+    "near": 2,
+    "below": 10,
+    "members": 89,
+    "left": 6
   },
   "stages": [
     {
@@ -197,18 +210,26 @@
       "day": "sat",
       "stage": 6,
       "wins": 4,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 228373248,
+      "opp_points": 252107530,
+      "home_players": 88,
+      "opp_players": 82,
+      "winner": "opp",
+      "margin": 23734282,
+      "home_share": 47.53,
+      "home_top10_share": 29.1,
+      "home_median": 2285251,
+      "mvp_home": {
+        "player": "antono1",
+        "points": 8596565,
+        "rank": 3
+      },
+      "mvp_opp": {
+        "player": "Акіо",
+        "points": 10770768,
+        "rank": 1
+      }
     }
   ],
   "integrity": {
@@ -259,26 +280,29 @@
         "live": false
       },
       "sat": {
-        "rows": 0,
+        "rows": 170,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
         "missing_names": 0,
         "unresolved": {},
-        "live": false
+        "live": true
       },
       "week": {
-        "rows": 188,
+        "rows": 171,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
         "missing_names": 0,
         "unresolved": {},
-        "live": false
+        "live": true
       }
     },
     "checksum": {
-      "exact": 188
+      "exact": 167,
+      "joined": 2,
+      "left": 13,
+      "live": 2
     },
     "checksum_issues": []
   },

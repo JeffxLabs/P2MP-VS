@@ -166,23 +166,23 @@ window.VS_MANIFEST = [
       "name": "Soldiers",
       "server": ""
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
       "home": 0,
-      "opp": 9
+      "opp": 13
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 2437913440,
-      "opp": 2723653180
+      "home": 2618232875,
+      "opp": 2958050631
     },
-    "members": 95,
-    "captured_at_server": "2026-11-28T07:06:39-02:00",
+    "members": 89,
+    "captured_at_server": "2026-11-28T23:57:57-02:00",
     "capture_window_server": [
       "2026-11-24T07:02:06-02:00",
-      "2026-11-28T07:06:39-02:00"
+      "2026-11-28T23:57:57-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "020a3f1349"
+    "data_version": "2a8fcc6244"
   }
 ];

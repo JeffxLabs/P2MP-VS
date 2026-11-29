@@ -65,8 +65,25 @@
       "profile": "p2mp",
       "frames": 130,
       "frames_dir": "p2mp/2026-11-28/20261128-070522"
+    },
+    {
+      "profile": "p2mp",
+      "tabs": [
+        "week",
+        "sat"
+      ],
+      "live_tabs": [
+        "week",
+        "sat"
+      ],
+      "started_server": "2026-11-28T23:55:33-02:00",
+      "ended_server": "2026-11-28T23:57:57-02:00",
+      "source": "late capture; Saturday recovered offline from saved frames"
     }
   ],
-  "live_tabs": [],
-  "last_capture_server": "2026-11-28T07:06:40-02:00"
+  "live_tabs": [
+    "sat",
+    "week"
+  ],
+  "last_capture_server": "2026-11-28T23:57:57-02:00"
 }
