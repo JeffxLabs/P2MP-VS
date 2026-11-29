@@ -59,8 +59,16 @@ def to_px(it: Dict[str, Any]) -> Dict[str, Any]:
 
 def is_rank_list(items: List[Dict[str, Any]]) -> bool:
     texts = {it["text"].strip() for it in items}
-    return "RANK" in texts and ("Player" in texts or "Points" in texts) and \
-        any(t in texts for t in ("Today", "This Week"))
+    if "RANK" not in texts or texts.isdisjoint({"Today", "This Week"}):
+        return False
+    if not texts.isdisjoint({"Player", "Points"}):
+        return True
+    # A scrolling announcement can cover BOTH column labels while the list is intact.
+    # Require independent screen landmarks AND aligned, numbered player rows.
+    if not {"Rank", "My Alliance"}.issubset(texts):
+        return False
+    board = parse_frame(items, view_top=VIEW_TOP_WEEK)
+    return board.rank_digits >= 3 and not board.digit_conflicts and len(board.complete_ranks()) >= 3
 
 
 def _digits(text: str) -> str:

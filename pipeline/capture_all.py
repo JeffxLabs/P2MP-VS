@@ -443,10 +443,14 @@ def _continuous_segment(dev, tab, store, pass_no, view_top, seen_max, seg, max_s
 
     def capper():
         i = 0
-        while not stop.is_set():
-            frames.put(dev.shot(f"{tab}_p{pass_no}_s{seg:02d}_{i:03d}"))
-            i += 1
-        frames.put(None)
+        try:
+            while not stop.is_set():
+                frames.put(dev.shot(f"{tab}_p{pass_no}_s{seg:02d}_{i:03d}"))
+                i += 1
+        except Exception as error:
+            frames.put(error)
+        finally:
+            frames.put(None)
 
     threads = [threading.Thread(target=mover, daemon=True), threading.Thread(target=capper, daemon=True)]
     for t in threads:
@@ -459,6 +463,8 @@ def _continuous_segment(dev, tab, store, pass_no, view_top, seen_max, seg, max_s
     try:
         while True:
             path = frames.get()
+            if isinstance(path, Exception):
+                raise path
             if path is None:
                 break
             n += 1
@@ -496,7 +502,7 @@ def _continuous_segment(dev, tab, store, pass_no, view_top, seen_max, seg, max_s
                 path = frames.get_nowait()
             except queue.Empty:
                 break
-            if path is None:
+            if path is None or isinstance(path, Exception):
                 continue
             items = dev.read(path)
             if is_rank_list(items):
@@ -598,7 +604,14 @@ def repair(dev, tab, store, view_top, live, rounds=3):
     fixed = set()
     name_tried = set()
     for rnd in range(1, rounds + 1):
-        probs = problems(store.merge(), live=live)
+        merged = store.merge()
+        probs = problems(merged, live=live)
+        if live and rnd == 1:
+            # One local revisit for an ambiguous label, not a second board scan.
+            for row in merged:
+                votes = list(row["diag"]["name_reads"].values())
+                if len(votes) > 1 and max(votes) / sum(votes) < 0.6:
+                    probs.setdefault(row["rank"], "name disagree")
         # Re-reading a name OCR reads differently every time (decorative glyphs) cannot settle it:
         # try such a rank once, then leave it to data/aliases.json
         probs = {r: w for r, w in probs.items() if not (w == "name disagree" and r in name_tried)}
@@ -669,24 +682,15 @@ def live_movement(merged):
     seen = {}
     for m in merged:
         k = loose_key(m["player"])
-        if k and k in seen:
-            signs.append(f"{m['player']} at ranks {seen[k]} and {m['rank']}")
-        seen.setdefault(k, m["rank"])
-        # A real move shows two different players (or point values) each read on 2+ frames at the
-        # same rank; one-off variants ('Zlaya' / 'ZlayaR') are OCR noise, not movement.
-        # cluster readings by similarity, so decoration variants ('TurkishWolfOC*' / 'TurkishWolfOC*O',
-        # '+SINt' / '†SIN†') count as one player
-        clusters = []
-        for n, c in m["diag"]["name_reads"].items():
-            k = loose_key(n)
-            for cl in clusters:
-                if difflib.SequenceMatcher(None, k, cl[0]).ratio() >= 0.7:
-                    cl[1] += c
-                    break
-            else:
-                clusters.append([k, c])
-        if sum(1 for _, c in clusters if c >= 2) > 1:
-            signs.append(f"rank {m['rank']} read as {sorted(m['diag']['name_reads'])}")
+        # A single misread matching someone else's name is not a duplicate.
+        reads = m["diag"]["name_reads"]
+        support = sum(c for name, c in reads.items() if loose_key(name) == k)
+        if k and support >= 2 and support * 2 > sum(reads.values()):
+            if k in seen:
+                signs.append(f"{m['player']} at ranks {seen[k]} and {m['rank']}")
+            seen.setdefault(k, m["rank"])
+        # Names alone (including repeated decorative glyph misreads), or a
+        # single bad digit, cannot establish movement. Keep variants in QA.
         if sum(1 for c in m["diag"]["points_reads"].values() if c >= 2) > 1:
             signs.append(f"rank {m['rank']} points {sorted(m['diag']['points_reads'])}")
     return signs
