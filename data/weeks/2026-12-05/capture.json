@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "started_server": "2026-12-01T07:00:29-02:00",
+      "ended_server": "2026-12-01T07:01:41-02:00",
+      "started_utc": "2026-12-01T09:00:29+00:00",
+      "tabs": [
+        "mon"
+      ],
+      "live_tabs": [],
+      "device": "127.0.0.1:5565",
+      "profile": "p2mp",
+      "frames": 120,
+      "frames_dir": "p2mp/2026-12-05/20261201-070029"
+    }
+  ],
+  "live_tabs": [],
+  "last_capture_server": "2026-12-01T07:01:41-02:00"
+}

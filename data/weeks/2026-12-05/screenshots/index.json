@@ -1,0 +1,572 @@
+{
+ "mon": [
+  {
+   "file": "mon/00011_mon_p1_top0.webp",
+   "ranks": [
+    1,
+    6
+   ],
+   "taken_at_server": "2026-12-01T07:00:48-02:00"
+  },
+  {
+   "file": "mon/00015_mon_p1_s00_003.webp",
+   "ranks": [
+    6,
+    11
+   ],
+   "taken_at_server": "2026-12-01T07:00:50-02:00"
+  },
+  {
+   "file": "mon/00016_mon_p1_s00_004.webp",
+   "ranks": [
+    7,
+    11
+   ],
+   "taken_at_server": "2026-12-01T07:00:51-02:00"
+  },
+  {
+   "file": "mon/00018_mon_p1_s00_006.webp",
+   "ranks": [
+    10,
+    15
+   ],
+   "taken_at_server": "2026-12-01T07:00:52-02:00"
+  },
+  {
+   "file": "mon/00019_mon_p1_s00_007.webp",
+   "ranks": [
+    11,
+    16
+   ],
+   "taken_at_server": "2026-12-01T07:00:52-02:00"
+  },
+  {
+   "file": "mon/00021_mon_p1_s00_009.webp",
+   "ranks": [
+    15,
+    19
+   ],
+   "taken_at_server": "2026-12-01T07:00:53-02:00"
+  },
+  {
+   "file": "mon/00022_mon_p1_s00_010.webp",
+   "ranks": [
+    16,
+    20
+   ],
+   "taken_at_server": "2026-12-01T07:00:53-02:00"
+  },
+  {
+   "file": "mon/00024_mon_p1_s00_012.webp",
+   "ranks": [
+    19,
+    24
+   ],
+   "taken_at_server": "2026-12-01T07:00:54-02:00"
+  },
+  {
+   "file": "mon/00025_mon_p1_s00_013.webp",
+   "ranks": [
+    21,
+    25
+   ],
+   "taken_at_server": "2026-12-01T07:00:55-02:00"
+  },
+  {
+   "file": "mon/00026_mon_p1_s00_014.webp",
+   "ranks": [
+    22,
+    27
+   ],
+   "taken_at_server": "2026-12-01T07:00:55-02:00"
+  },
+  {
+   "file": "mon/00028_mon_p1_s00_016.webp",
+   "ranks": [
+    26,
+    30
+   ],
+   "taken_at_server": "2026-12-01T07:00:56-02:00"
+  },
+  {
+   "file": "mon/00029_mon_p1_s00_017.webp",
+   "ranks": [
+    27,
+    32
+   ],
+   "taken_at_server": "2026-12-01T07:00:56-02:00"
+  },
+  {
+   "file": "mon/00031_mon_p1_s00_019.webp",
+   "ranks": [
+    30,
+    35
+   ],
+   "taken_at_server": "2026-12-01T07:00:57-02:00"
+  },
+  {
+   "file": "mon/00033_mon_p1_s00_021.webp",
+   "ranks": [
+    33,
+    38
+   ],
+   "taken_at_server": "2026-12-01T07:00:58-02:00"
+  },
+  {
+   "file": "mon/00034_mon_p1_s00_022.webp",
+   "ranks": [
+    35,
+    39
+   ],
+   "taken_at_server": "2026-12-01T07:00:59-02:00"
+  },
+  {
+   "file": "mon/00035_mon_p1_s00_023.webp",
+   "ranks": [
+    37,
+    41
+   ],
+   "taken_at_server": "2026-12-01T07:00:59-02:00"
+  },
+  {
+   "file": "mon/00036_mon_p1_s00_024.webp",
+   "ranks": [
+    38,
+    43
+   ],
+   "taken_at_server": "2026-12-01T07:01:00-02:00"
+  },
+  {
+   "file": "mon/00038_mon_p1_s00_026.webp",
+   "ranks": [
+    41,
+    46
+   ],
+   "taken_at_server": "2026-12-01T07:01:01-02:00"
+  },
+  {
+   "file": "mon/00040_mon_p1_s00_028.webp",
+   "ranks": [
+    44,
+    49
+   ],
+   "taken_at_server": "2026-12-01T07:01:01-02:00"
+  },
+  {
+   "file": "mon/00041_mon_p1_s00_029.webp",
+   "ranks": [
+    46,
+    50
+   ],
+   "taken_at_server": "2026-12-01T07:01:02-02:00"
+  },
+  {
+   "file": "mon/00043_mon_p1_s00_031.webp",
+   "ranks": [
+    49,
+    53
+   ],
+   "taken_at_server": "2026-12-01T07:01:03-02:00"
+  },
+  {
+   "file": "mon/00044_mon_p1_s00_032.webp",
+   "ranks": [
+    51,
+    55
+   ],
+   "taken_at_server": "2026-12-01T07:01:03-02:00"
+  },
+  {
+   "file": "mon/00046_mon_p1_s00_034.webp",
+   "ranks": [
+    54,
+    58
+   ],
+   "taken_at_server": "2026-12-01T07:01:04-02:00"
+  },
+  {
+   "file": "mon/00047_mon_p1_s00_035.webp",
+   "ranks": [
+    55,
+    60
+   ],
+   "taken_at_server": "2026-12-01T07:01:05-02:00"
+  },
+  {
+   "file": "mon/00048_mon_p1_s00_036.webp",
+   "ranks": [
+    57,
+    62
+   ],
+   "taken_at_server": "2026-12-01T07:01:05-02:00"
+  },
+  {
+   "file": "mon/00051_mon_p1_s00_039.webp",
+   "ranks": [
+    61,
+    66
+   ],
+   "taken_at_server": "2026-12-01T07:01:06-02:00"
+  },
+  {
+   "file": "mon/00052_mon_p1_s00_040.webp",
+   "ranks": [
+    63,
+    68
+   ],
+   "taken_at_server": "2026-12-01T07:01:07-02:00"
+  },
+  {
+   "file": "mon/00053_mon_p1_s00_041.webp",
+   "ranks": [
+    64,
+    69
+   ],
+   "taken_at_server": "2026-12-01T07:01:07-02:00"
+  },
+  {
+   "file": "mon/00055_mon_p1_s00_043.webp",
+   "ranks": [
+    68,
+    72
+   ],
+   "taken_at_server": "2026-12-01T07:01:08-02:00"
+  },
+  {
+   "file": "mon/00056_mon_p1_s00_044.webp",
+   "ranks": [
+    69,
+    74
+   ],
+   "taken_at_server": "2026-12-01T07:01:09-02:00"
+  },
+  {
+   "file": "mon/00058_mon_p1_s00_046.webp",
+   "ranks": [
+    72,
+    77
+   ],
+   "taken_at_server": "2026-12-01T07:01:09-02:00"
+  },
+  {
+   "file": "mon/00059_mon_p1_s00_047.webp",
+   "ranks": [
+    74,
+    78
+   ],
+   "taken_at_server": "2026-12-01T07:01:10-02:00"
+  },
+  {
+   "file": "mon/00060_mon_p1_s00_048.webp",
+   "ranks": [
+    75,
+    80
+   ],
+   "taken_at_server": "2026-12-01T07:01:10-02:00"
+  },
+  {
+   "file": "mon/00061_mon_p1_s00_049.webp",
+   "ranks": [
+    77,
+    81
+   ],
+   "taken_at_server": "2026-12-01T07:01:11-02:00"
+  },
+  {
+   "file": "mon/00062_mon_p1_s00_050.webp",
+   "ranks": [
+    79,
+    83
+   ],
+   "taken_at_server": "2026-12-01T07:01:11-02:00"
+  },
+  {
+   "file": "mon/00064_mon_p1_s00_052.webp",
+   "ranks": [
+    82,
+    86
+   ],
+   "taken_at_server": "2026-12-01T07:01:12-02:00"
+  },
+  {
+   "file": "mon/00066_mon_p1_s00_054.webp",
+   "ranks": [
+    84,
+    89
+   ],
+   "taken_at_server": "2026-12-01T07:01:13-02:00"
+  },
+  {
+   "file": "mon/00068_mon_p1_s00_056.webp",
+   "ranks": [
+    87,
+    92
+   ],
+   "taken_at_server": "2026-12-01T07:01:14-02:00"
+  },
+  {
+   "file": "mon/00069_mon_p1_s00_057.webp",
+   "ranks": [
+    89,
+    94
+   ],
+   "taken_at_server": "2026-12-01T07:01:14-02:00"
+  },
+  {
+   "file": "mon/00071_mon_p1_s00_059.webp",
+   "ranks": [
+    92,
+    96
+   ],
+   "taken_at_server": "2026-12-01T07:01:15-02:00"
+  },
+  {
+   "file": "mon/00072_mon_p1_s00_060.webp",
+   "ranks": [
+    94,
+    98
+   ],
+   "taken_at_server": "2026-12-01T07:01:16-02:00"
+  },
+  {
+   "file": "mon/00073_mon_p1_s00_061.webp",
+   "ranks": [
+    96,
+    100
+   ],
+   "taken_at_server": "2026-12-01T07:01:16-02:00"
+  },
+  {
+   "file": "mon/00075_mon_p1_s00_063.webp",
+   "ranks": [
+    98,
+    103
+   ],
+   "taken_at_server": "2026-12-01T07:01:17-02:00"
+  },
+  {
+   "file": "mon/00076_mon_p1_s00_064.webp",
+   "ranks": [
+    100,
+    105
+   ],
+   "taken_at_server": "2026-12-01T07:01:17-02:00"
+  },
+  {
+   "file": "mon/00078_mon_p1_s00_066.webp",
+   "ranks": [
+    103,
+    107
+   ],
+   "taken_at_server": "2026-12-01T07:01:18-02:00"
+  },
+  {
+   "file": "mon/00079_mon_p1_s00_067.webp",
+   "ranks": [
+    105,
+    109
+   ],
+   "taken_at_server": "2026-12-01T07:01:19-02:00"
+  },
+  {
+   "file": "mon/00080_mon_p1_s00_068.webp",
+   "ranks": [
+    106,
+    111
+   ],
+   "taken_at_server": "2026-12-01T07:01:19-02:00"
+  },
+  {
+   "file": "mon/00082_mon_p1_s00_070.webp",
+   "ranks": [
+    109,
+    114
+   ],
+   "taken_at_server": "2026-12-01T07:01:20-02:00"
+  },
+  {
+   "file": "mon/00084_mon_p1_s00_072.webp",
+   "ranks": [
+    112,
+    116
+   ],
+   "taken_at_server": "2026-12-01T07:01:21-02:00"
+  },
+  {
+   "file": "mon/00085_mon_p1_s00_073.webp",
+   "ranks": [
+    113,
+    118
+   ],
+   "taken_at_server": "2026-12-01T07:01:21-02:00"
+  },
+  {
+   "file": "mon/00086_mon_p1_s00_074.webp",
+   "ranks": [
+    115,
+    120
+   ],
+   "taken_at_server": "2026-12-01T07:01:22-02:00"
+  },
+  {
+   "file": "mon/00088_mon_p1_s00_076.webp",
+   "ranks": [
+    118,
+    123
+   ],
+   "taken_at_server": "2026-12-01T07:01:23-02:00"
+  },
+  {
+   "file": "mon/00089_mon_p1_s00_077.webp",
+   "ranks": [
+    120,
+    125
+   ],
+   "taken_at_server": "2026-12-01T07:01:23-02:00"
+  },
+  {
+   "file": "mon/00090_mon_p1_s00_078.webp",
+   "ranks": [
+    121,
+    126
+   ],
+   "taken_at_server": "2026-12-01T07:01:24-02:00"
+  },
+  {
+   "file": "mon/00093_mon_p1_s00_081.webp",
+   "ranks": [
+    126,
+    130
+   ],
+   "taken_at_server": "2026-12-01T07:01:25-02:00"
+  },
+  {
+   "file": "mon/00094_mon_p1_s00_082.webp",
+   "ranks": [
+    127,
+    132
+   ],
+   "taken_at_server": "2026-12-01T07:01:25-02:00"
+  },
+  {
+   "file": "mon/00095_mon_p1_s00_083.webp",
+   "ranks": [
+    129,
+    134
+   ],
+   "taken_at_server": "2026-12-01T07:01:26-02:00"
+  },
+  {
+   "file": "mon/00097_mon_p1_s00_085.webp",
+   "ranks": [
+    132,
+    137
+   ],
+   "taken_at_server": "2026-12-01T07:01:27-02:00"
+  },
+  {
+   "file": "mon/00098_mon_p1_s00_086.webp",
+   "ranks": [
+    134,
+    139
+   ],
+   "taken_at_server": "2026-12-01T07:01:27-02:00"
+  },
+  {
+   "file": "mon/00099_mon_p1_s00_087.webp",
+   "ranks": [
+    135,
+    140
+   ],
+   "taken_at_server": "2026-12-01T07:01:28-02:00"
+  },
+  {
+   "file": "mon/00101_mon_p1_s00_089.webp",
+   "ranks": [
+    139,
+    143
+   ],
+   "taken_at_server": "2026-12-01T07:01:28-02:00"
+  },
+  {
+   "file": "mon/00102_mon_p1_s00_090.webp",
+   "ranks": [
+    140,
+    145
+   ],
+   "taken_at_server": "2026-12-01T07:01:29-02:00"
+  },
+  {
+   "file": "mon/00103_mon_p1_s00_091.webp",
+   "ranks": [
+    142,
+    146
+   ],
+   "taken_at_server": "2026-12-01T07:01:29-02:00"
+  },
+  {
+   "file": "mon/00105_mon_p1_s00_093.webp",
+   "ranks": [
+    145,
+    149
+   ],
+   "taken_at_server": "2026-12-01T07:01:30-02:00"
+  },
+  {
+   "file": "mon/00106_mon_p1_s00_094.webp",
+   "ranks": [
+    146,
+    151
+   ],
+   "taken_at_server": "2026-12-01T07:01:31-02:00"
+  },
+  {
+   "file": "mon/00107_mon_p1_s00_095.webp",
+   "ranks": [
+    148,
+    153
+   ],
+   "taken_at_server": "2026-12-01T07:01:31-02:00"
+  },
+  {
+   "file": "mon/00109_mon_p1_s00_097.webp",
+   "ranks": [
+    151,
+    156
+   ],
+   "taken_at_server": "2026-12-01T07:01:32-02:00"
+  },
+  {
+   "file": "mon/00110_mon_p1_s00_098.webp",
+   "ranks": [
+    153,
+    158
+   ],
+   "taken_at_server": "2026-12-01T07:01:33-02:00"
+  },
+  {
+   "file": "mon/00112_mon_p1_s00_100.webp",
+   "ranks": [
+    156,
+    161
+   ],
+   "taken_at_server": "2026-12-01T07:01:33-02:00"
+  },
+  {
+   "file": "mon/00115_mon_p1_s00_103.webp",
+   "ranks": [
+    158,
+    163
+   ],
+   "taken_at_server": "2026-12-01T07:01:35-02:00"
+  },
+  {
+   "file": "mon/00120_mon_p1_bottom.webp",
+   "ranks": [
+    158,
+    163
+   ],
+   "taken_at_server": "2026-12-01T07:01:39-02:00"
+  }
+ ]
+}

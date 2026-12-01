@@ -184,5 +184,36 @@ window.VS_MANIFEST = [
     ],
     "captured_at_approximate": false,
     "data_version": "2a8fcc6244"
+  },
+  {
+    "id": "2026-12-05",
+    "home": {
+      "tag": "P2MP",
+      "name": "NowaPolandia",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "",
+      "name": "",
+      "server": ""
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 0,
+      "opp": 1
+    },
+    "decided": null,
+    "weekly_points": {
+      "home": 459758219,
+      "opp": 718655388
+    },
+    "members": 83,
+    "captured_at_server": "2026-12-01T07:01:39-02:00",
+    "capture_window_server": [
+      "2026-12-01T07:01:39-02:00",
+      "2026-12-01T07:01:39-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "ed634d3478"
   }
 ];
