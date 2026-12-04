@@ -1,20 +1,18 @@
 {
   "accepted": true,
   "account": "p2mp",
-  "archive_commit": "821fd8dcdbb25d27bc542c1e6552607e25b3a82d",
-  "archive_path": "runs/2026-12-05/CAAAEDE9-D199-4E99-A290-EBF5B0DECA15/p2mp",
+  "archive_commit": "a7c6e7f6c0563a31f5ed7a04597ee9a14d1b9424",
+  "archive_path": "runs/2026-12-05/EF5F9CF3-A004-41DA-AF7F-9E98B6526BEA/p2mp",
   "capture": {
     "account": "p2mp",
     "capture_mode": "bridge",
     "captured_tabs": [
-      "tue",
-      "wed",
       "thu"
     ],
     "ocr_backend": "bridge-direct",
     "partial_week": true,
-    "sealed_at": "2026-12-04T23:09:44.925759+00:00",
-    "site_source_commit": "8fbf6daf32b203225e5650502dd4822f5daa28de",
+    "sealed_at": "2026-12-04T23:37:44.207948+00:00",
+    "site_source_commit": "54b525ca8ec375cf67c4cde9d8994c8397b2f065",
     "verified_tabs": [
       "mon",
       "tue",
@@ -29,7 +27,7 @@
   "capture_mode": "bridge",
   "chunks": [],
   "evidence_file": "bridge-evidence.json",
-  "job_id": "CAAAEDE9-D199-4E99-A290-EBF5B0DECA15",
+  "job_id": "EF5F9CF3-A004-41DA-AF7F-9E98B6526BEA",
   "purpose": "capture",
   "repository": "git@github.com:JeffxLabs/P2MP-VS.git",
   "requested_accounts": [

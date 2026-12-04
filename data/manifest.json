@@ -207,13 +207,13 @@
       "home": 1603663364,
       "opp": 2386952958
     },
-    "members": 89,
-    "captured_at_server": "2026-12-04T21:09:44-02:00",
+    "members": 86,
+    "captured_at_server": "2026-12-04T21:37:44-02:00",
     "capture_window_server": [
       "2026-12-01T07:01:39-02:00",
-      "2026-12-04T21:09:44-02:00"
+      "2026-12-04T21:37:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "50987293aa"
+    "data_version": "9dc5474674"
   }
 ]

@@ -2332,12 +2332,19 @@
       "capture_mode": "bridge",
       "rows": 158,
       "unresolved": {},
-      "captured_at": "2026-12-04T21:09:44-02:00"
+      "captured_at": "2026-12-04T21:37:44-02:00"
     }
   },
   "week": "2026-12-05",
   "profile": "p2mp",
   "device": "127.0.0.1:5555",
   "ok": true,
-  "capture_mode": "bridge"
+  "capture_mode": "bridge",
+  "roster": {
+    "count": 86,
+    "source": "query_public_info+memberDic",
+    "captured_at": "2026-12-04T21:37:44-02:00",
+    "snapshot_day": "fri",
+    "with_join_time": 86
+  }
 }
