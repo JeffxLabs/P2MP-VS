@@ -193,27 +193,27 @@ window.VS_MANIFEST = [
       "server": "S117"
     },
     "opponent": {
-      "tag": "",
-      "name": "",
-      "server": ""
+      "tag": "DEZN",
+      "name": "DEADZONE",
+      "server": "S124"
     },
     "status": "in_progress",
     "score": {
       "home": 0,
-      "opp": 1
+      "opp": 7
     },
-    "decided": null,
+    "decided": "opp",
     "weekly_points": {
-      "home": 459758219,
-      "opp": 718655388
+      "home": 1603663364,
+      "opp": 2386952958
     },
-    "members": 83,
-    "captured_at_server": "2026-12-01T07:01:39-02:00",
+    "members": 89,
+    "captured_at_server": "2026-12-04T21:09:44-02:00",
     "capture_window_server": [
       "2026-12-01T07:01:39-02:00",
-      "2026-12-01T07:01:39-02:00"
+      "2026-12-04T21:09:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "ed634d3478"
+    "data_version": "3c5720b2ab"
   }
 ];

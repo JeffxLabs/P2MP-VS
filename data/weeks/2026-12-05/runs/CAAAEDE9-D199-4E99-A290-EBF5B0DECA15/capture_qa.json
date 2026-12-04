@@ -1,0 +1,2343 @@
+{
+  "tabs": {
+    "mon": {
+      "tab": "mon",
+      "live": false,
+      "passes": [
+        {
+          "pass": 1,
+          "bottom_rank": 163,
+          "ranks": 163,
+          "frames": 111,
+          "rejected_frames": 2,
+          "unresolved": {},
+          "finished_at": "2026-12-01T07:01:40-02:00"
+        }
+      ],
+      "unresolved": {},
+      "diagnostics": [
+        {
+          "rank": 1,
+          "player": "Irek86",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "44798456": 3
+          },
+          "name_reads": {
+            "Irek86": 3
+          }
+        },
+        {
+          "rank": 2,
+          "player": "Clementina",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "38484628": 4
+          },
+          "name_reads": {
+            "Clementina": 4
+          }
+        },
+        {
+          "rank": 3,
+          "player": "uselessone",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "32893560": 4
+          },
+          "name_reads": {
+            "uselessone": 4
+          }
+        },
+        {
+          "rank": 4,
+          "player": "Silubur",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "27389130": 4
+          },
+          "name_reads": {
+            "Silubur": 4
+          }
+        },
+        {
+          "rank": 5,
+          "player": "konyara",
+          "n_obs": 6,
+          "n_clean": 5,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "20456466": 5
+          },
+          "name_reads": {
+            "konyara": 5
+          }
+        },
+        {
+          "rank": 6,
+          "player": "Shafft88",
+          "n_obs": 7,
+          "n_clean": 6,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "19981300": 6
+          },
+          "name_reads": {
+            "Shafft88": 6
+          }
+        },
+        {
+          "rank": 7,
+          "player": "Acapulco",
+          "n_obs": 7,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "19930696": 4
+          },
+          "name_reads": {
+            "Acapulco": 4
+          }
+        },
+        {
+          "rank": 8,
+          "player": "promo",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "19279800": 3
+          },
+          "name_reads": {
+            "promo": 3
+          }
+        },
+        {
+          "rank": 9,
+          "player": "ggens",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "17821178": 4
+          },
+          "name_reads": {
+            "ggens": 4
+          }
+        },
+        {
+          "rank": 10,
+          "player": "Austen",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "16505476": 4
+          },
+          "name_reads": {
+            "Austen": 4
+          }
+        },
+        {
+          "rank": 11,
+          "player": "Амфетамин",
+          "n_obs": 5,
+          "n_clean": 5,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "15174732": 5
+          },
+          "name_reads": {
+            "Амфетамин": 5
+          }
+        },
+        {
+          "rank": 12,
+          "player": "ZiGGLar-Khan-28",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "14570582": 3
+          },
+          "name_reads": {
+            "ZiGGLar-Khan-28": 3
+          }
+        },
+        {
+          "rank": 13,
+          "player": "aleks0ndr",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "14112314": 3
+          },
+          "name_reads": {
+            "aleks0ndr": 2,
+            "aleksOndr": 1
+          }
+        },
+        {
+          "rank": 14,
+          "player": "edik08",
+          "n_obs": 4,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "14091546": 2
+          },
+          "name_reads": {
+            "edik08": 2
+          }
+        },
+        {
+          "rank": 15,
+          "player": "iva4a",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "14075596": 3
+          },
+          "name_reads": {
+            "iva4a": 3
+          }
+        },
+        {
+          "rank": 16,
+          "player": "KILLMUNGER",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "13769920": 3
+          },
+          "name_reads": {
+            "KILLMUNGER": 3
+          }
+        },
+        {
+          "rank": 17,
+          "player": "SashaQ",
+          "n_obs": 3,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "12857858": 2
+          },
+          "name_reads": {
+            "SashaQ": 2
+          }
+        },
+        {
+          "rank": 18,
+          "player": "KekWKratex",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "12342114": 3
+          },
+          "name_reads": {
+            "KekWKratex": 3
+          }
+        },
+        {
+          "rank": 19,
+          "player": "fpsmaster63",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "12025708": 4
+          },
+          "name_reads": {
+            "fpsmaster63": 4
+          }
+        },
+        {
+          "rank": 20,
+          "player": "Damaqe",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11978736": 3
+          },
+          "name_reads": {
+            "Damaqe": 3
+          }
+        },
+        {
+          "rank": 21,
+          "player": "Barosanu",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11702872": 3
+          },
+          "name_reads": {
+            "Barosanu": 3
+          }
+        },
+        {
+          "rank": 22,
+          "player": "Ночная фурия",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11596048": 4
+          },
+          "name_reads": {
+            "Ночная фурия": 4
+          }
+        },
+        {
+          "rank": 23,
+          "player": "T92",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11342718": 3
+          },
+          "name_reads": {
+            "T92": 3
+          }
+        },
+        {
+          "rank": 24,
+          "player": "МишаЛенин",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11169966": 4
+          },
+          "name_reads": {
+            "МишаЛенин": 4
+          }
+        },
+        {
+          "rank": 25,
+          "player": "3rd",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11132244": 3
+          },
+          "name_reads": {
+            "3rd": 3
+          }
+        },
+        {
+          "rank": 26,
+          "player": "ГрязнаяБорода",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "11018052": 3
+          },
+          "name_reads": {
+            "ГрязнаяБорода": 3
+          }
+        },
+        {
+          "rank": 27,
+          "player": "SoulQBee",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10999734": 4
+          },
+          "name_reads": {
+            "SoulQBee": 4
+          }
+        },
+        {
+          "rank": 28,
+          "player": "DzenPro",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10728840": 3
+          },
+          "name_reads": {
+            "DzenPro": 3
+          }
+        },
+        {
+          "rank": 29,
+          "player": "TonyLoco",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10601328": 3
+          },
+          "name_reads": {
+            "TonyLoco": 3
+          }
+        },
+        {
+          "rank": 30,
+          "player": "Vovanuchx",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10372686": 4
+          },
+          "name_reads": {
+            "Vovanuchx": 4
+          }
+        },
+        {
+          "rank": 31,
+          "player": "Vladinarius",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10323606": 3
+          },
+          "name_reads": {
+            "Vladinarius": 3
+          }
+        },
+        {
+          "rank": 32,
+          "player": "s7r3s",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10220360": 4
+          },
+          "name_reads": {
+            "s7r3s": 4
+          }
+        },
+        {
+          "rank": 33,
+          "player": "Farittatarstan",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "10158118": 4
+          },
+          "name_reads": {
+            "Farittatarstan": 4
+          }
+        },
+        {
+          "rank": 34,
+          "player": "antono1",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9840560": 4
+          },
+          "name_reads": {
+            "antono1": 4
+          }
+        },
+        {
+          "rank": 35,
+          "player": "LINK",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9757478": 4
+          },
+          "name_reads": {
+            "LINK": 4
+          }
+        },
+        {
+          "rank": 36,
+          "player": "ThePunisher000",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9742492": 3
+          },
+          "name_reads": {
+            "ThePunisher000": 3
+          }
+        },
+        {
+          "rank": 37,
+          "player": "PanTofelek",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9692680": 3
+          },
+          "name_reads": {
+            "PanTofelek": 3
+          }
+        },
+        {
+          "rank": 38,
+          "player": "MSG-Rev",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9597162": 4
+          },
+          "name_reads": {
+            "MSG-Rev": 4
+          }
+        },
+        {
+          "rank": 39,
+          "player": "BoGRaT",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9026490": 4
+          },
+          "name_reads": {
+            "BoGRaT": 4
+          }
+        },
+        {
+          "rank": 40,
+          "player": "Macee",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "9020364": 3
+          },
+          "name_reads": {
+            "Macee": 3
+          }
+        },
+        {
+          "rank": 41,
+          "player": "Teksas",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8964056": 4
+          },
+          "name_reads": {
+            "Teksas": 4
+          }
+        },
+        {
+          "rank": 42,
+          "player": "DuhOhoti",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8928980": 3
+          },
+          "name_reads": {
+            "DuhOhoti": 3
+          }
+        },
+        {
+          "rank": 43,
+          "player": "Meekhun55",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8836054": 4
+          },
+          "name_reads": {
+            "Meekhun55": 4
+          }
+        },
+        {
+          "rank": 44,
+          "player": "Torro75",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8794982": 4
+          },
+          "name_reads": {
+            "Torro75®": 1,
+            "Torro75": 3
+          }
+        },
+        {
+          "rank": 45,
+          "player": "annabree",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8772552": 3
+          },
+          "name_reads": {
+            "annabree": 3
+          }
+        },
+        {
+          "rank": 46,
+          "player": "Dewellswings",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8771728": 4
+          },
+          "name_reads": {
+            "Dewellswings": 4
+          }
+        },
+        {
+          "rank": 47,
+          "player": "NANY",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8759652": 3
+          },
+          "name_reads": {
+            "NANY": 3
+          }
+        },
+        {
+          "rank": 48,
+          "player": "CommanderNoname",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8545324": 3
+          },
+          "name_reads": {
+            "CommanderNoname": 3
+          }
+        },
+        {
+          "rank": 49,
+          "player": "L1zkaaa",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8525140": 4
+          },
+          "name_reads": {
+            "L1zkaaa": 4
+          }
+        },
+        {
+          "rank": 50,
+          "player": "Kiki008",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8486716": 3
+          },
+          "name_reads": {
+            "Kiki008": 3
+          }
+        },
+        {
+          "rank": 51,
+          "player": "PiggysPops",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8423448": 3
+          },
+          "name_reads": {
+            "PiggysPops": 3
+          }
+        },
+        {
+          "rank": 52,
+          "player": "Assassin888",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8389264": 3
+          },
+          "name_reads": {
+            "Assassin888": 3
+          }
+        },
+        {
+          "rank": 53,
+          "player": "Егерь1",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8159392": 3
+          },
+          "name_reads": {
+            "Егерь1": 3
+          }
+        },
+        {
+          "rank": 54,
+          "player": "RazrStorm",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8145316": 3
+          },
+          "name_reads": {
+            "RazrStorm": 3
+          }
+        },
+        {
+          "rank": 55,
+          "player": "Wolschebnik",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8065230": 4
+          },
+          "name_reads": {
+            "Wolschebnik": 4
+          }
+        },
+        {
+          "rank": 56,
+          "player": "Толпаежиков",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8062578": 3
+          },
+          "name_reads": {
+            "Толпаежиков": 3
+          }
+        },
+        {
+          "rank": 57,
+          "player": "Yzjeyabella",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "8057782": 4
+          },
+          "name_reads": {
+            "Yzjeyabella": 4
+          }
+        },
+        {
+          "rank": 58,
+          "player": "Манюня-23",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7965700": 3
+          },
+          "name_reads": {
+            "Манюня-23": 3
+          }
+        },
+        {
+          "rank": 59,
+          "player": "Polina",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7891302": 3
+          },
+          "name_reads": {
+            "Polina": 2,
+            "Polina\"": 1
+          }
+        },
+        {
+          "rank": 60,
+          "player": "Иброхим",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7793894": 4
+          },
+          "name_reads": {
+            "Иброхим": 4
+          }
+        },
+        {
+          "rank": 61,
+          "player": "Uhabina",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7741448": 4
+          },
+          "name_reads": {
+            "Uhabina": 4
+          }
+        },
+        {
+          "rank": 62,
+          "player": "Джексон47",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7687434": 4
+          },
+          "name_reads": {
+            "Джексон47": 4
+          }
+        },
+        {
+          "rank": 63,
+          "player": "partas",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7606668": 4
+          },
+          "name_reads": {
+            "partas": 4
+          }
+        },
+        {
+          "rank": 64,
+          "player": "MrElite",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7605594": 4
+          },
+          "name_reads": {
+            "MrElite": 4
+          }
+        },
+        {
+          "rank": 65,
+          "player": "Chillen",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7594544": 4
+          },
+          "name_reads": {
+            "Chillen": 4
+          }
+        },
+        {
+          "rank": 66,
+          "player": "kKarma",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7575890": 4
+          },
+          "name_reads": {
+            "kKarma": 4
+          }
+        },
+        {
+          "rank": 67,
+          "player": "LouD70",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7559710": 3
+          },
+          "name_reads": {
+            "LouD70": 3
+          }
+        },
+        {
+          "rank": 68,
+          "player": "GaladrielMorgoth",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7418560": 4
+          },
+          "name_reads": {
+            "GaladrielMorgoth": 4
+          }
+        },
+        {
+          "rank": 69,
+          "player": "TIIGR",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7375990": 4
+          },
+          "name_reads": {
+            "TIIGR": 4
+          }
+        },
+        {
+          "rank": 70,
+          "player": "ElkaD",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7345538": 3
+          },
+          "name_reads": {
+            "ElkaD": 3
+          }
+        },
+        {
+          "rank": 71,
+          "player": "SZ37",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7336178": 3
+          },
+          "name_reads": {
+            "SZ37": 3
+          }
+        },
+        {
+          "rank": 72,
+          "player": "ReD73",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7298802": 4
+          },
+          "name_reads": {
+            "ReD73": 4
+          }
+        },
+        {
+          "rank": 73,
+          "player": "CRUtheCAR",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7287984": 3
+          },
+          "name_reads": {
+            "CRUtheCAR": 3
+          }
+        },
+        {
+          "rank": 74,
+          "player": "rostnickoff",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7257482": 4
+          },
+          "name_reads": {
+            "rostnickoff": 4
+          }
+        },
+        {
+          "rank": 75,
+          "player": "ImranOne",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7201788": 4
+          },
+          "name_reads": {
+            "ImranOne": 4
+          }
+        },
+        {
+          "rank": 76,
+          "player": "Commander2qpthoQ",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "7069494": 3
+          },
+          "name_reads": {
+            "Commander2qpthoQ": 2,
+            "Commander2qpth0Q": 1
+          }
+        },
+        {
+          "rank": 77,
+          "player": "Sweatybollocks",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6974386": 4
+          },
+          "name_reads": {
+            "Sweatybollocks": 4
+          }
+        },
+        {
+          "rank": 78,
+          "player": "---D---",
+          "n_obs": 5,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6811730": 2
+          },
+          "name_reads": {
+            "---D---": 1,
+            "---D": 1
+          }
+        },
+        {
+          "rank": 79,
+          "player": "Koulbloodid",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6451280": 3
+          },
+          "name_reads": {
+            "Koulbloodid": 3
+          }
+        },
+        {
+          "rank": 80,
+          "player": "DrifterFF66",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6441186": 3
+          },
+          "name_reads": {
+            "DrifterFF66": 3
+          }
+        },
+        {
+          "rank": 81,
+          "player": "Соя",
+          "n_obs": 3,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6297778": 2
+          },
+          "name_reads": {
+            "Соя": 2
+          }
+        },
+        {
+          "rank": 82,
+          "player": "Baha1987",
+          "n_obs": 4,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6104238": 2
+          },
+          "name_reads": {
+            "Baha1987": 2
+          }
+        },
+        {
+          "rank": 83,
+          "player": "Trickzor",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "6043950": 3
+          },
+          "name_reads": {
+            "Trickzo": 1,
+            "Trickzor": 2
+          }
+        },
+        {
+          "rank": 84,
+          "player": "Ладья",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5802350": 3
+          },
+          "name_reads": {
+            "Ладья": 3
+          }
+        },
+        {
+          "rank": 85,
+          "player": "LeChU",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5694442": 3
+          },
+          "name_reads": {
+            "LeChU": 3
+          }
+        },
+        {
+          "rank": 86,
+          "player": "RedSectorA",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5552018": 4
+          },
+          "name_reads": {
+            "RedSectorA": 4
+          }
+        },
+        {
+          "rank": 87,
+          "player": "robOn8er",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5538568": 4
+          },
+          "name_reads": {
+            "robOn8er": 4
+          }
+        },
+        {
+          "rank": 88,
+          "player": "Maihealu",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5404144": 3
+          },
+          "name_reads": {
+            "Maihealu": 3
+          }
+        },
+        {
+          "rank": 89,
+          "player": "JoboL",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5351384": 4
+          },
+          "name_reads": {
+            "JoboL": 4
+          }
+        },
+        {
+          "rank": 90,
+          "player": "OliKielce",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5329212": 3
+          },
+          "name_reads": {
+            "OliKielce": 3
+          }
+        },
+        {
+          "rank": 91,
+          "player": "Sever782",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5321482": 3
+          },
+          "name_reads": {
+            "Sever782": 3
+          }
+        },
+        {
+          "rank": 92,
+          "player": "DRG70",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "5257470": 3
+          },
+          "name_reads": {
+            "DRG70": 3
+          }
+        },
+        {
+          "rank": 93,
+          "player": "Burattino",
+          "n_obs": 4,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4902452": 2
+          },
+          "name_reads": {
+            "Burattino": 2
+          }
+        },
+        {
+          "rank": 94,
+          "player": "Benjy111",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4717784": 3
+          },
+          "name_reads": {
+            "Benjy111": 3
+          }
+        },
+        {
+          "rank": 95,
+          "player": "JSP Le",
+          "n_obs": 3,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4640886": 2
+          },
+          "name_reads": {
+            "JSP Le": 1,
+            "JSP💪": 1
+          }
+        },
+        {
+          "rank": 96,
+          "player": "DedKuzmich",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4621210": 3
+          },
+          "name_reads": {
+            "DedKuzmich": 3
+          }
+        },
+        {
+          "rank": 97,
+          "player": "STRANGER",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4516824": 3
+          },
+          "name_reads": {
+            "STRANGER": 2,
+            "ISTRANGERY": 1
+          }
+        },
+        {
+          "rank": 98,
+          "player": "NCC-1701",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4340356": 4
+          },
+          "name_reads": {
+            "NCC-1701": 4
+          }
+        },
+        {
+          "rank": 99,
+          "player": "Daniel7",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4253824": 3
+          },
+          "name_reads": {
+            "Daniel7": 3
+          }
+        },
+        {
+          "rank": 100,
+          "player": "Sanzh0",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4243262": 4
+          },
+          "name_reads": {
+            "Sanzh0": 4
+          }
+        },
+        {
+          "rank": 101,
+          "player": "Muhammad35",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4201250": 3
+          },
+          "name_reads": {
+            "Muhammad35": 3
+          }
+        },
+        {
+          "rank": 102,
+          "player": "TheSkinWalker",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4170422": 3
+          },
+          "name_reads": {
+            "TheSkinWalker": 3
+          }
+        },
+        {
+          "rank": 103,
+          "player": "Fury73",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4148384": 4
+          },
+          "name_reads": {
+            "Fury73": 4
+          }
+        },
+        {
+          "rank": 104,
+          "player": "AlexandrU",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "4086858": 3
+          },
+          "name_reads": {
+            "AlexandrU": 3
+          }
+        },
+        {
+          "rank": 105,
+          "player": "Арчибалт",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3992606": 4
+          },
+          "name_reads": {
+            "Арчибалт": 4
+          }
+        },
+        {
+          "rank": 106,
+          "player": "deral",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3971252": 4
+          },
+          "name_reads": {
+            "deral": 4
+          }
+        },
+        {
+          "rank": 107,
+          "player": "Margo-1",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3913642": 3
+          },
+          "name_reads": {
+            "Margo-1": 3
+          }
+        },
+        {
+          "rank": 108,
+          "player": "Apparatchik",
+          "n_obs": 4,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3831222": 2
+          },
+          "name_reads": {
+            "Apparatchik": 2
+          }
+        },
+        {
+          "rank": 109,
+          "player": "Vol831",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3804550": 3
+          },
+          "name_reads": {
+            "Vol831": 2,
+            "Vo1831": 1
+          }
+        },
+        {
+          "rank": 110,
+          "player": "RobboUK",
+          "n_obs": 4,
+          "n_clean": 2,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3765694": 2
+          },
+          "name_reads": {
+            "RobboUK": 2
+          }
+        },
+        {
+          "rank": 111,
+          "player": "Brotherman",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3697298": 3
+          },
+          "name_reads": {
+            "Brotherman": 3
+          }
+        },
+        {
+          "rank": 112,
+          "player": "Манип",
+          "n_obs": 3,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3655780": 3
+          },
+          "name_reads": {
+            "Манип": 3
+          }
+        },
+        {
+          "rank": 113,
+          "player": "AdrianGuardado",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3364164": 4
+          },
+          "name_reads": {
+            "AdrianGuardado": 4
+          }
+        },
+        {
+          "rank": 114,
+          "player": "WeaponX",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3351202": 4
+          },
+          "name_reads": {
+            "WeaponX": 4
+          }
+        },
+        {
+          "rank": 115,
+          "player": "Kstat1",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3332808": 4
+          },
+          "name_reads": {
+            "Kstat1": 4
+          }
+        },
+        {
+          "rank": 116,
+          "player": "Sserko",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3321078": 3
+          },
+          "name_reads": {
+            "Sserko": 3
+          }
+        },
+        {
+          "rank": 117,
+          "player": "Mak-kz",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3298172": 3
+          },
+          "name_reads": {
+            "Mak-kz": 3
+          }
+        },
+        {
+          "rank": 118,
+          "player": "Igori",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3287976": 4
+          },
+          "name_reads": {
+            "Igori": 4
+          }
+        },
+        {
+          "rank": 119,
+          "player": "jjbeast",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3265280": 3
+          },
+          "name_reads": {
+            "jjbeast": 3
+          }
+        },
+        {
+          "rank": 120,
+          "player": "Scorp-6262",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3257028": 4
+          },
+          "name_reads": {
+            "Scorp-6262": 4
+          }
+        },
+        {
+          "rank": 121,
+          "player": "DarioG",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3233472": 4
+          },
+          "name_reads": {
+            "DarioG": 4
+          }
+        },
+        {
+          "rank": 122,
+          "player": "Zehragümrah",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3231860": 3
+          },
+          "name_reads": {
+            "Zehragümrah": 3
+          }
+        },
+        {
+          "rank": 123,
+          "player": "ROBsss3V666",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3209450": 4
+          },
+          "name_reads": {
+            "ROBsss3V666": 4
+          }
+        },
+        {
+          "rank": 124,
+          "player": "dante121",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3131470": 4
+          },
+          "name_reads": {
+            "dante121": 4
+          }
+        },
+        {
+          "rank": 125,
+          "player": "Jer2026",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3060777": 4
+          },
+          "name_reads": {
+            "Jer2026": 4
+          }
+        },
+        {
+          "rank": 126,
+          "player": "MTC66",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3032708": 4
+          },
+          "name_reads": {
+            "MTC66": 4
+          }
+        },
+        {
+          "rank": 127,
+          "player": "Константинч",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3022060": 4
+          },
+          "name_reads": {
+            "Константинч": 4
+          }
+        },
+        {
+          "rank": 128,
+          "player": "nikax",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "3003200": 3
+          },
+          "name_reads": {
+            "nikax": 3
+          }
+        },
+        {
+          "rank": 129,
+          "player": "patryk8619",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2998888": 4
+          },
+          "name_reads": {
+            "patryk8619": 4
+          }
+        },
+        {
+          "rank": 130,
+          "player": "Robsss666666",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2987196": 3
+          },
+          "name_reads": {
+            "Robsss666666": 3
+          }
+        },
+        {
+          "rank": 131,
+          "player": "LokoFeN",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2860700": 3
+          },
+          "name_reads": {
+            "LokoFeN": 3
+          }
+        },
+        {
+          "rank": 132,
+          "player": "LanKa",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2753430": 4
+          },
+          "name_reads": {
+            "LanKa": 4
+          }
+        },
+        {
+          "rank": 133,
+          "player": "ColinNZ",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2736566": 3
+          },
+          "name_reads": {
+            "ColinNZ": 3
+          }
+        },
+        {
+          "rank": 134,
+          "player": "Bezerkers",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2639348": 4
+          },
+          "name_reads": {
+            "Bezerkers": 4
+          }
+        },
+        {
+          "rank": 135,
+          "player": "Hyperdermic",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2568250": 4
+          },
+          "name_reads": {
+            "Hyperdermic": 4
+          }
+        },
+        {
+          "rank": 136,
+          "player": "VictorY",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2393344": 3
+          },
+          "name_reads": {
+            "VictorY": 3
+          }
+        },
+        {
+          "rank": 137,
+          "player": "soupkilla",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2377372": 4
+          },
+          "name_reads": {
+            "soupkilla": 4
+          }
+        },
+        {
+          "rank": 138,
+          "player": "MyDeath",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2167390": 3
+          },
+          "name_reads": {
+            "MyDeath": 3
+          }
+        },
+        {
+          "rank": 139,
+          "player": "Nikolai2312",
+          "n_obs": 5,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2148710": 4
+          },
+          "name_reads": {
+            "Nikolai2312": 4
+          }
+        },
+        {
+          "rank": 140,
+          "player": "ddingdongbel",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2120906": 4
+          },
+          "name_reads": {
+            "ddingdongbel": 4
+          }
+        },
+        {
+          "rank": 141,
+          "player": "TemoisDaGreat",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2057990": 3
+          },
+          "name_reads": {
+            "TemoisDaGreat": 3
+          }
+        },
+        {
+          "rank": 142,
+          "player": "Ginger2",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2021525": 3
+          },
+          "name_reads": {
+            "Ginger2": 3
+          }
+        },
+        {
+          "rank": 143,
+          "player": "Kenzo2001",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "2016782": 3
+          },
+          "name_reads": {
+            "Kenzo2001": 3
+          }
+        },
+        {
+          "rank": 144,
+          "player": "Cikita",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1962850": 3
+          },
+          "name_reads": {
+            "Cikita": 3
+          }
+        },
+        {
+          "rank": 145,
+          "player": "HazeWhisper",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1941554": 4
+          },
+          "name_reads": {
+            "HazeWhisper": 4
+          }
+        },
+        {
+          "rank": 146,
+          "player": "ArturoCM",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1890818": 4
+          },
+          "name_reads": {
+            "ArturoCM": 4
+          }
+        },
+        {
+          "rank": 147,
+          "player": "ISAN",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1779140": 3
+          },
+          "name_reads": {
+            "ISAN": 3
+          }
+        },
+        {
+          "rank": 148,
+          "player": "Zvr",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1629336": 4
+          },
+          "name_reads": {
+            "Zvr": 4
+          }
+        },
+        {
+          "rank": 149,
+          "player": "Izhaar",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1458088": 3
+          },
+          "name_reads": {
+            "Izhaar": 3
+          }
+        },
+        {
+          "rank": 150,
+          "player": "Scrapper125",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1319450": 3
+          },
+          "name_reads": {
+            "Scrapper125": 3
+          }
+        },
+        {
+          "rank": 151,
+          "player": "сидоджи-дубоshit",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1277150": 4
+          },
+          "name_reads": {
+            "сидоджи-дубоshit": 3,
+            "сидоджи-дубoshit": 1
+          }
+        },
+        {
+          "rank": 152,
+          "player": "34savages",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1254550": 3
+          },
+          "name_reads": {
+            "34savages": 3
+          }
+        },
+        {
+          "rank": 153,
+          "player": "Jalae",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1227700": 4
+          },
+          "name_reads": {
+            "Jalae": 4
+          }
+        },
+        {
+          "rank": 154,
+          "player": "03472485924",
+          "n_obs": 4,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1158830": 3
+          },
+          "name_reads": {
+            "03472485924": 3
+          }
+        },
+        {
+          "rank": 155,
+          "player": "Taknado",
+          "n_obs": 5,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1054440": 3
+          },
+          "name_reads": {
+            "Taknado": 3
+          }
+        },
+        {
+          "rank": 156,
+          "player": "пус130",
+          "n_obs": 4,
+          "n_clean": 4,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "1034700": 4
+          },
+          "name_reads": {
+            "пус130": 2,
+            "nуc130": 2
+          }
+        },
+        {
+          "rank": 157,
+          "player": "Сарбон07",
+          "n_obs": 6,
+          "n_clean": 3,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "974812": 3
+          },
+          "name_reads": {
+            "Сарбон07": 3
+          }
+        },
+        {
+          "rank": 158,
+          "player": "НаглоеНебо",
+          "n_obs": 8,
+          "n_clean": 6,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "963940": 6
+          },
+          "name_reads": {
+            "НаглоеНебо": 6
+          }
+        },
+        {
+          "rank": 159,
+          "player": "Encantador",
+          "n_obs": 10,
+          "n_clean": 8,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "800796": 8
+          },
+          "name_reads": {
+            "Encantador": 8
+          }
+        },
+        {
+          "rank": 160,
+          "player": "DuôNue",
+          "n_obs": 10,
+          "n_clean": 9,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "776300": 9
+          },
+          "name_reads": {
+            "DuôNue": 5,
+            "DuôNuC": 4
+          }
+        },
+        {
+          "rank": 161,
+          "player": "ISAK",
+          "n_obs": 9,
+          "n_clean": 9,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "670300": 9
+          },
+          "name_reads": {
+            "ISAK": 9
+          }
+        },
+        {
+          "rank": 162,
+          "player": "Biondo",
+          "n_obs": 8,
+          "n_clean": 8,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "637945": 8
+          },
+          "name_reads": {
+            "Biondo": 8
+          }
+        },
+        {
+          "rank": 163,
+          "player": "Ronsky",
+          "n_obs": 8,
+          "n_clean": 7,
+          "points_agree": 1.0,
+          "name_agree": 1.0,
+          "points_reads": {
+            "612844": 7
+          },
+          "name_reads": {
+            "Ronsky": 7
+          }
+        }
+      ],
+      "captured_at": "2026-12-01T07:01:40-02:00"
+    },
+    "tue": {
+      "tab": "tue",
+      "capture_mode": "bridge",
+      "rows": 154,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:09:44-02:00"
+    },
+    "wed": {
+      "tab": "wed",
+      "capture_mode": "bridge",
+      "rows": 158,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:09:44-02:00"
+    },
+    "thu": {
+      "tab": "thu",
+      "capture_mode": "bridge",
+      "rows": 158,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:09:44-02:00"
+    }
+  },
+  "week": "2026-12-05",
+  "profile": "p2mp",
+  "device": "127.0.0.1:5555",
+  "ok": true,
+  "capture_mode": "bridge"
+}

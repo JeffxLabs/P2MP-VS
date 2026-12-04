@@ -6,16 +6,16 @@
     "server": "S117"
   },
   "opponent": {
-    "tag": "",
-    "name": "",
-    "server": ""
+    "tag": "DEZN",
+    "name": "DEADZONE",
+    "server": "S124"
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-01T07:01:39-02:00",
+  "captured_at_server": "2026-12-04T21:09:44-02:00",
   "capture_window_server": [
     "2026-12-01T07:01:39-02:00",
-    "2026-12-01T07:01:39-02:00"
+    "2026-12-04T21:09:44-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -23,28 +23,43 @@
       "at": "2026-12-01T07:01:39-02:00",
       "source": "screenshots",
       "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-04T21:09:44-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-04T21:09:44-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "thu": {
+      "at": "2026-12-04T21:09:44-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 1
+    "opp": 7
   },
-  "wins_remaining": 12,
-  "decided": null,
+  "wins_remaining": 6,
+  "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 459758219,
-    "opp": 718655388
+    "home": 1603663364,
+    "opp": 2386952958
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 4,
-    "near": 2,
-    "below": 77,
-    "members": 83,
+    "met": 56,
+    "near": 1,
+    "below": 32,
+    "members": 89,
     "left": 0
   },
   "stages": [
@@ -77,52 +92,76 @@
       "day": "tue",
       "stage": 2,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 291364746,
+      "opp_points": 394979281,
+      "home_players": 79,
+      "opp_players": 75,
+      "winner": "opp",
+      "margin": 103614535,
+      "home_share": 42.45,
+      "home_top10_share": 27.6,
+      "home_median": 3376947,
+      "mvp_home": {
+        "player": "TonyLoco",
+        "points": 9278310,
+        "rank": 7
+      },
+      "mvp_opp": {
+        "player": "konyara",
+        "points": 15358517,
+        "rank": 1
+      }
     },
     {
       "day": "wed",
       "stage": 3,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 308249986,
+      "opp_points": 451331920,
+      "home_players": 79,
+      "opp_players": 79,
+      "winner": "opp",
+      "margin": 143081934,
+      "home_share": 40.58,
+      "home_top10_share": 30.2,
+      "home_median": 3358758,
+      "mvp_home": {
+        "player": "RedSectorA",
+        "points": 18048050,
+        "rank": 3
+      },
+      "mvp_opp": {
+        "player": "promo",
+        "points": 20264157,
+        "rank": 1
+      }
     },
     {
       "day": "thu",
       "stage": 4,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 544290413,
+      "opp_points": 821986369,
+      "home_players": 80,
+      "opp_players": 78,
+      "winner": "opp",
+      "margin": 277695956,
+      "home_share": 39.84,
+      "home_top10_share": 31.4,
+      "home_median": 5506886,
+      "mvp_home": {
+        "player": "Austen",
+        "points": 23630980,
+        "rank": 5
+      },
+      "mvp_opp": {
+        "player": "Clementina",
+        "points": 52386686,
+        "rank": 1
+      }
     },
     {
       "day": "fri",
@@ -171,7 +210,7 @@
         "live": false
       },
       "tue": {
-        "rows": 0,
+        "rows": 154,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -180,7 +219,7 @@
         "live": false
       },
       "wed": {
-        "rows": 0,
+        "rows": 158,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -189,7 +228,7 @@
         "live": false
       },
       "thu": {
-        "rows": 0,
+        "rows": 158,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -216,7 +255,7 @@
         "live": false
       },
       "week": {
-        "rows": 163,
+        "rows": 175,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -226,7 +265,7 @@
       }
     },
     "checksum": {
-      "exact": 163
+      "exact": 175
     },
     "checksum_issues": []
   },
