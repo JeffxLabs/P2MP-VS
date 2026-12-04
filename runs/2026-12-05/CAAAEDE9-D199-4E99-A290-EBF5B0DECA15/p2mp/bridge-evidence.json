@@ -1,0 +1,6408 @@
+{
+  "accepted": true,
+  "account": "p2mp",
+  "identity_proof": {
+    "account": "p2mp",
+    "alliance_tag": "P2MP",
+    "identity": "apparatchik",
+    "player_id": "157173571701",
+    "serial": "127.0.0.1:5555",
+    "server": "117",
+    "verification_mode": "bridge",
+    "verified_at": "2026-12-04T23:10:25.589090+00:00",
+    "viewer": "157173571701"
+  },
+  "job_id": "CAAAEDE9-D199-4E99-A290-EBF5B0DECA15",
+  "raw_bridge_capture": {
+    "activityId": "580010001",
+    "days": {
+      "2": [
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "konyara",
+          "playerId": "138151370876",
+          "points": 15358517,
+          "rank": 1
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Clementina",
+          "playerId": "141428088956",
+          "points": 13063510,
+          "rank": 2
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0422\u043e\u043b\u043f\u0430\u0435\u0436\u0438\u043a\u043e\u0432",
+          "playerId": "141277364348",
+          "points": 11171960,
+          "rank": 3
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0438\u0448\u0430\u041b\u0435\u043d\u0438\u043d",
+          "playerId": "139642503292",
+          "points": 10586940,
+          "rank": 4
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Shafft88",
+          "playerId": "141790208124",
+          "points": 10285436,
+          "rank": 5
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u043e\u0447\u043d\u0430\u044f\u2022\u0444\u0443\u0440\u0438\u044f",
+          "playerId": "137491595388",
+          "points": 9294887,
+          "rank": 6
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TonyLoco",
+          "playerId": "125934411893",
+          "points": 9278310,
+          "rank": 7
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Silubur",
+          "playerId": "139981570172",
+          "points": 9040839,
+          "rank": 8
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sanzh0",
+          "playerId": "137970245756",
+          "points": 8920699,
+          "rank": 9
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Sweatybollocks",
+          "playerId": "127255314549",
+          "points": 8804586,
+          "rank": 10
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "OliKielce",
+          "playerId": "127416320117",
+          "points": 8741709,
+          "rank": 11
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Austen",
+          "playerId": "127810953333",
+          "points": 8660286,
+          "rank": 12
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Irek86",
+          "playerId": "138436149372",
+          "points": 8594648,
+          "rank": 13
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u044e\u043d\u044f-23",
+          "playerId": "139662090364",
+          "points": 8160108,
+          "rank": 14
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DedKuzmich",
+          "playerId": "141314007164",
+          "points": 8119649,
+          "rank": 15
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0418\u0431\u0440\u043e\u0445\u0438\u043c",
+          "playerId": "139649269884",
+          "points": 8105974,
+          "rank": 16
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "3rd",
+          "playerId": "127141199989",
+          "points": 7661891,
+          "rank": 17
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Yzjeyabella",
+          "playerId": "128086679669",
+          "points": 7605712,
+          "rank": 18
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SoulQBee",
+          "playerId": "128192471157",
+          "points": 7557818,
+          "rank": 19
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Wolschebnik",
+          "playerId": "141010649212",
+          "points": 7474217,
+          "rank": 20
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "annabree",
+          "playerId": "170199982204",
+          "points": 7469098,
+          "rank": 21
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "robOn8er",
+          "playerId": "126937890933",
+          "points": 7440040,
+          "rank": 22
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "fpsmaster63",
+          "playerId": "139886575740",
+          "points": 7383349,
+          "rank": 23
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "CommanderNoname",
+          "playerId": "141346775164",
+          "points": 7379761,
+          "rank": 24
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "iva4a",
+          "playerId": "140701024380",
+          "points": 7363896,
+          "rank": 25
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "T92",
+          "playerId": "127915860085",
+          "points": 7345198,
+          "rank": 26
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "uselessone",
+          "playerId": "140978528380",
+          "points": 7258487,
+          "rank": 27
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vovanuchx",
+          "playerId": "139939233916",
+          "points": 7229702,
+          "rank": 28
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "RazrStorm",
+          "playerId": "140178653308",
+          "points": 7225925,
+          "rank": 29
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Damaqe",
+          "playerId": "138846552188",
+          "points": 7224213,
+          "rank": 30
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "edik08",
+          "playerId": "141282394236",
+          "points": 7221911,
+          "rank": 31
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "antono1",
+          "playerId": "126054391925",
+          "points": 7190684,
+          "rank": 32
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2013\u2013\u2013D\u2013\u2013\u2013",
+          "playerId": "140855648380",
+          "points": 6323786,
+          "rank": 33
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0414\u0436\u0435\u043a\u0441\u043e\u043d47",
+          "playerId": "141348847740",
+          "points": 6263231,
+          "rank": 34
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ggens",
+          "playerId": "141728809084",
+          "points": 6189425,
+          "rank": 35
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DRG70",
+          "playerId": "141044613244",
+          "points": 6121686,
+          "rank": 36
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "promo",
+          "playerId": "140737339516",
+          "points": 5982175,
+          "rank": 37
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ThePunisher000",
+          "playerId": "128006971509",
+          "points": 5934648,
+          "rank": 38
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RobboUK",
+          "playerId": "127763669109",
+          "points": 5779311,
+          "rank": 39
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Burattino",
+          "playerId": "139528650876",
+          "points": 5754995,
+          "rank": 40
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "TIIGR",
+          "playerId": "137409765500",
+          "points": 5642986,
+          "rank": 41
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sserko",
+          "playerId": "141706952828",
+          "points": 5524056,
+          "rank": 42
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DzenPro",
+          "playerId": "137887744124",
+          "points": 5477499,
+          "rank": 43
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Fury73",
+          "playerId": "127788490869",
+          "points": 5472938,
+          "rank": 44
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Benjy111",
+          "playerId": "127167086709",
+          "points": 5472351,
+          "rank": 45
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "A\u043c\u0444\u0435\u0442\u0430\u043c\u0438\u043d",
+          "playerId": "139910684796",
+          "points": 5430063,
+          "rank": 46
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Brotherman",
+          "playerId": "127073353845",
+          "points": 5408460,
+          "rank": 47
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SZ37",
+          "playerId": "127356977269",
+          "points": 5407358,
+          "rank": 48
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Macee",
+          "playerId": "127409709173",
+          "points": 5385945,
+          "rank": 49
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Assassin888",
+          "playerId": "141872283772",
+          "points": 5239731,
+          "rank": 50
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Polina\ud83d\udda4",
+          "playerId": "141642907772",
+          "points": 5211036,
+          "rank": 51
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Farittatarstan",
+          "playerId": "140872409212",
+          "points": 4926012,
+          "rank": 52
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "aleks0ndr",
+          "playerId": "138262380668",
+          "points": 4865463,
+          "rank": 53
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sever782",
+          "playerId": "138675150972",
+          "points": 4844898,
+          "rank": 54
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "D\u0e19\u00f4N\u0e19\u212d",
+          "playerId": "125859528821",
+          "points": 4745066,
+          "rank": 55
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Uhabina",
+          "playerId": "138444783740",
+          "points": 4723730,
+          "rank": 56
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MSG-Rev",
+          "playerId": "128085786741",
+          "points": 4700038,
+          "rank": 57
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DuhOhoti",
+          "playerId": "141188399228",
+          "points": 4663557,
+          "rank": 58
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LouD70",
+          "playerId": "126324334709",
+          "points": 4603348,
+          "rank": 59
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Barosanu",
+          "playerId": "126196973685",
+          "points": 4577882,
+          "rank": 60
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "rostnickoff",
+          "playerId": "141553991804",
+          "points": 4573372,
+          "rank": 61
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Mak-kz",
+          "playerId": "141713793148",
+          "points": 4532080,
+          "rank": 63
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "GaladrielMorgoth",
+          "playerId": "138991657077",
+          "points": 4503841,
+          "rank": 64
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "BoGRaT",
+          "playerId": "138899570812",
+          "points": 4478400,
+          "rank": 65
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "CRUtheCAR",
+          "playerId": "127750520949",
+          "points": 4475738,
+          "rank": 66
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u0438\u043f",
+          "playerId": "141644259452",
+          "points": 4450332,
+          "rank": 67
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0415\u0433\u0435\u0440\u044c1",
+          "playerId": "140623741052",
+          "points": 4413022,
+          "rank": 68
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MTC66",
+          "playerId": "127724683381",
+          "points": 4406659,
+          "rank": 69
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "NANY",
+          "playerId": "126654865525",
+          "points": 4345261,
+          "rank": 70
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LokoFeN",
+          "playerId": "127574384757",
+          "points": 4319897,
+          "rank": 71
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kiki008",
+          "playerId": "127614296181",
+          "points": 4268561,
+          "rank": 72
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LlNK",
+          "playerId": "128180199541",
+          "points": 4266440,
+          "rank": 73
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "LanKa",
+          "playerId": "138930954364",
+          "points": 4132084,
+          "rank": 74
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Chillen",
+          "playerId": "126890942581",
+          "points": 4113715,
+          "rank": 75
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ZiGGLar-Khan-28",
+          "playerId": "127089991797",
+          "points": 4101792,
+          "rank": 76
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d\u0447",
+          "playerId": "140894085244",
+          "points": 4075690,
+          "rank": 77
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sash\u0430Q",
+          "playerId": "141321519228",
+          "points": 3977593,
+          "rank": 79
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Baha1987",
+          "playerId": "139922882684",
+          "points": 3950716,
+          "rank": 80
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0410\u0440\u0447\u0438\u0431\u0430\u043b\u0442",
+          "playerId": "141638451324",
+          "points": 3942369,
+          "rank": 81
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Acapulco",
+          "playerId": "139127939196",
+          "points": 3896515,
+          "rank": 82
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vladinarius",
+          "playerId": "137504055420",
+          "points": 3838616,
+          "rank": 83
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Apparatchik",
+          "playerId": "157173571701",
+          "points": 3835723,
+          "rank": 84
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Dewellswings",
+          "playerId": "126787027061",
+          "points": 3813650,
+          "rank": 85
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JoboL",
+          "playerId": "126818631797",
+          "points": 3772987,
+          "rank": 86
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Maihealu",
+          "playerId": "128011370613",
+          "points": 3769447,
+          "rank": 87
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Muhammad35",
+          "playerId": "139233583228",
+          "points": 3711337,
+          "rank": 88
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MrElite",
+          "playerId": "127758499957",
+          "points": 3626725,
+          "rank": 89
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PanTofelek",
+          "playerId": "126034870389",
+          "points": 3626020,
+          "rank": 90
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RedSectorA",
+          "playerId": "127849259125",
+          "points": 3620168,
+          "rank": 91
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "partas",
+          "playerId": "126173896821",
+          "points": 3528631,
+          "rank": 92
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nikax",
+          "playerId": "126396498037",
+          "points": 3527825,
+          "rank": 93
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "deral",
+          "playerId": "137640673404",
+          "points": 3515652,
+          "rank": 94
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Teksas",
+          "playerId": "140013756540",
+          "points": 3452477,
+          "rank": 95
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0413\u0440\u044f\u0437\u043d\u0430\u044f\u0411\u043e\u0440\u043e\u0434\u0430",
+          "playerId": "141627318396",
+          "points": 3398772,
+          "rank": 96
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PiggysPops",
+          "playerId": "128175333493",
+          "points": 3376947,
+          "rank": 97
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Koulbloodid",
+          "playerId": "125954441333",
+          "points": 3370759,
+          "rank": 98
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Daniel7",
+          "playerId": "141503578236",
+          "points": 3363514,
+          "rank": 99
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u0430\u0440\u0431\u043e\u043d07",
+          "playerId": "141337428092",
+          "points": 3278548,
+          "rank": 100
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "KekWKratex",
+          "playerId": "139765883004",
+          "points": 3271932,
+          "rank": 101
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DrifterFF66",
+          "playerId": "127442681973",
+          "points": 3172821,
+          "rank": 102
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "AdrianGuardado",
+          "playerId": "126460108917",
+          "points": 3144397,
+          "rank": 103
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DarioG",
+          "playerId": "126277591157",
+          "points": 3124362,
+          "rank": 104
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ImranOne",
+          "playerId": "137584820348",
+          "points": 3079590,
+          "rank": 105
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Kstat1",
+          "playerId": "138221199484",
+          "points": 3064452,
+          "rank": 106
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "s7r3s",
+          "playerId": "126277779573",
+          "points": 3049570,
+          "rank": 107
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vol831",
+          "playerId": "138808926332",
+          "points": 2986287,
+          "rank": 108
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jalae",
+          "playerId": "126431289461",
+          "points": 2917100,
+          "rank": 109
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nyc130",
+          "playerId": "125892419701",
+          "points": 2877389,
+          "rank": 110
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Torro75",
+          "playerId": "128120569973",
+          "points": 2871751,
+          "rank": 111
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Nikolai2312",
+          "playerId": "126347485301",
+          "points": 2857837,
+          "rank": 112
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2591ST\u211d\u265e\u2115GER\u2591",
+          "playerId": "141562265724",
+          "points": 2833545,
+          "rank": 113
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JSP\ud83e\uddbe",
+          "playerId": "128163455093",
+          "points": 2686225,
+          "rank": 114
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Cikita",
+          "playerId": "127892086901",
+          "points": 2645798,
+          "rank": 115
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Hyperdermic",
+          "playerId": "126498824309",
+          "points": 2613180,
+          "rank": 116
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ReD73",
+          "playerId": "141020364924",
+          "points": 2563120,
+          "rank": 117
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jer2026",
+          "playerId": "126520533109",
+          "points": 2560938,
+          "rank": 118
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ginger2",
+          "playerId": "127333703797",
+          "points": 2480935,
+          "rank": 119
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "L1zkaaa",
+          "playerId": "166288507004",
+          "points": 2472487,
+          "rank": 120
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "HazeWhisper",
+          "playerId": "127616458869",
+          "points": 2450760,
+          "rank": 121
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "patryk8619",
+          "playerId": "126357684341",
+          "points": 2442690,
+          "rank": 122
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041b\u0430\u0434\u044c\u044f",
+          "playerId": "138348699772",
+          "points": 2388922,
+          "rank": 123
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Taknado",
+          "playerId": "138549026940",
+          "points": 2371574,
+          "rank": 124
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zehrag\u00fcmrah",
+          "playerId": "137917448316",
+          "points": 2355474,
+          "rank": 125
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ArturoCM",
+          "playerId": "128142401653",
+          "points": 2315114,
+          "rank": 126
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ColinNZ",
+          "playerId": "126069129333",
+          "points": 2309086,
+          "rank": 127
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Scorp-6262",
+          "playerId": "139503517820",
+          "points": 2301261,
+          "rank": 128
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Robsss666666",
+          "playerId": "127964602485",
+          "points": 2300499,
+          "rank": 129
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Scrapper125",
+          "playerId": "126957379701",
+          "points": 2084837,
+          "rank": 130
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ElkaD",
+          "playerId": "127517065333",
+          "points": 2071037,
+          "rank": 131
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "KILLMUNGER",
+          "playerId": "127697789045",
+          "points": 2008257,
+          "rank": 132
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "jjbeast",
+          "playerId": "126997692533",
+          "points": 1884800,
+          "rank": 133
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Trickzor",
+          "playerId": "127483527285",
+          "points": 1822687,
+          "rank": 134
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "VictorY",
+          "playerId": "127490752629",
+          "points": 1779012,
+          "rank": 135
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ROBsss3V666",
+          "playerId": "134945456245",
+          "points": 1727045,
+          "rank": 136
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "kKarma",
+          "playerId": "137783345276",
+          "points": 1668000,
+          "rank": 137
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u043e\u044f",
+          "playerId": "137423765628",
+          "points": 1627662,
+          "rank": 138
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Encantador",
+          "playerId": "126215954549",
+          "points": 1586098,
+          "rank": 139
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LeChU",
+          "playerId": "127764963445",
+          "points": 1566550,
+          "rank": 140
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0441\u0438\u0434\u043e\u0434\u0436\u0438-\u0434\u0443\u0431\u043eshit",
+          "playerId": "137821765756",
+          "points": 1527200,
+          "rank": 141
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Bezerkers",
+          "playerId": "126562336885",
+          "points": 1360199,
+          "rank": 142
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Meekhun55",
+          "playerId": "127248785525",
+          "points": 1341667,
+          "rank": 143
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "soupkilla",
+          "playerId": "128011755637",
+          "points": 1300144,
+          "rank": 144
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "WeaponX",
+          "playerId": "126512701557",
+          "points": 1237775,
+          "rank": 145
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ISAN",
+          "playerId": "141194788988",
+          "points": 1128593,
+          "rank": 146
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TheSkinWalker",
+          "playerId": "127972982901",
+          "points": 1021887,
+          "rank": 147
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Izhaar",
+          "playerId": "139337777276",
+          "points": 932838,
+          "rank": 148
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "NCC-1701",
+          "playerId": "126092804213",
+          "points": 871857,
+          "rank": 149
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TemoisDaGreat",
+          "playerId": "127814803573",
+          "points": 855475,
+          "rank": 150
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "03472485924",
+          "playerId": "127044518005",
+          "points": 702295,
+          "rank": 151
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Biondo",
+          "playerId": "126783701109",
+          "points": 643225,
+          "rank": 152
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ronsky",
+          "playerId": "128195330165",
+          "points": 231882,
+          "rank": 153
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u0430\u0433\u043b\u043e\u0435\u041d\u0435\u0431\u043e",
+          "playerId": "138966024316",
+          "points": 197800,
+          "rank": 154
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zvr",
+          "playerId": "138225860732",
+          "points": 109400,
+          "rank": 155
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kenzo2001",
+          "playerId": "126811218037",
+          "points": 3200,
+          "rank": 156
+        }
+      ],
+      "3": [
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "promo",
+          "playerId": "140737339516",
+          "points": 20264157,
+          "rank": 1
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Irek86",
+          "playerId": "138436149372",
+          "points": 19861119,
+          "rank": 2
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RedSectorA",
+          "playerId": "127849259125",
+          "points": 18048050,
+          "rank": 3
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u043e\u0447\u043d\u0430\u044f\u2022\u0444\u0443\u0440\u0438\u044f",
+          "playerId": "137491595388",
+          "points": 16476868,
+          "rank": 4
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2591ST\u211d\u265e\u2115GER\u2591",
+          "playerId": "141562265724",
+          "points": 14873759,
+          "rank": 5
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "konyara",
+          "playerId": "138151370876",
+          "points": 13594258,
+          "rank": 6
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Austen",
+          "playerId": "127810953333",
+          "points": 11583808,
+          "rank": 7
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "BoGRaT",
+          "playerId": "138899570812",
+          "points": 11539613,
+          "rank": 8
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Shafft88",
+          "playerId": "141790208124",
+          "points": 11049838,
+          "rank": 9
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0438\u0448\u0430\u041b\u0435\u043d\u0438\u043d",
+          "playerId": "139642503292",
+          "points": 11026729,
+          "rank": 10
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "uselessone",
+          "playerId": "140978528380",
+          "points": 10132656,
+          "rank": 11
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Clementina",
+          "playerId": "141428088956",
+          "points": 10100452,
+          "rank": 12
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ggens",
+          "playerId": "141728809084",
+          "points": 9002901,
+          "rank": 13
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "RazrStorm",
+          "playerId": "140178653308",
+          "points": 8881228,
+          "rank": 14
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0422\u043e\u043b\u043f\u0430\u0435\u0436\u0438\u043a\u043e\u0432",
+          "playerId": "141277364348",
+          "points": 8753114,
+          "rank": 15
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SZ37",
+          "playerId": "127356977269",
+          "points": 8752716,
+          "rank": 16
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Fury73",
+          "playerId": "127788490869",
+          "points": 8620887,
+          "rank": 17
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "aleks0ndr",
+          "playerId": "138262380668",
+          "points": 8617263,
+          "rank": 18
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0415\u0433\u0435\u0440\u044c1",
+          "playerId": "140623741052",
+          "points": 8602199,
+          "rank": 19
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "A\u043c\u0444\u0435\u0442\u0430\u043c\u0438\u043d",
+          "playerId": "139910684796",
+          "points": 8446087,
+          "rank": 20
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vovanuchx",
+          "playerId": "139939233916",
+          "points": 8336005,
+          "rank": 21
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ZiGGLar-Khan-28",
+          "playerId": "127089991797",
+          "points": 8294259,
+          "rank": 22
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "edik08",
+          "playerId": "141282394236",
+          "points": 8114608,
+          "rank": 23
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "D\u0e19\u00f4N\u0e19\u212d",
+          "playerId": "125859528821",
+          "points": 8107509,
+          "rank": 24
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "fpsmaster63",
+          "playerId": "139886575740",
+          "points": 8105172,
+          "rank": 25
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Assassin888",
+          "playerId": "141872283772",
+          "points": 8027679,
+          "rank": 26
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u044e\u043d\u044f-23",
+          "playerId": "139662090364",
+          "points": 7999605,
+          "rank": 27
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "iva4a",
+          "playerId": "140701024380",
+          "points": 7937592,
+          "rank": 28
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0414\u0436\u0435\u043a\u0441\u043e\u043d47",
+          "playerId": "141348847740",
+          "points": 7924483,
+          "rank": 29
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Damaqe",
+          "playerId": "138846552188",
+          "points": 7654999,
+          "rank": 30
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "CommanderNoname",
+          "playerId": "141346775164",
+          "points": 7642831,
+          "rank": 31
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "3rd",
+          "playerId": "127141199989",
+          "points": 7549413,
+          "rank": 32
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Macee",
+          "playerId": "127409709173",
+          "points": 7452890,
+          "rank": 33
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "annabree",
+          "playerId": "170199982204",
+          "points": 7449254,
+          "rank": 34
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "GaladrielMorgoth",
+          "playerId": "138991657077",
+          "points": 7401152,
+          "rank": 35
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Barosanu",
+          "playerId": "126196973685",
+          "points": 7312569,
+          "rank": 36
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PiggysPops",
+          "playerId": "128175333493",
+          "points": 7167739,
+          "rank": 37
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sash\u0430Q",
+          "playerId": "141321519228",
+          "points": 7167667,
+          "rank": 38
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DRG70",
+          "playerId": "141044613244",
+          "points": 6820594,
+          "rank": 39
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Koulbloodid",
+          "playerId": "125954441333",
+          "points": 6699620,
+          "rank": 40
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DzenPro",
+          "playerId": "137887744124",
+          "points": 6551448,
+          "rank": 41
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0418\u0431\u0440\u043e\u0445\u0438\u043c",
+          "playerId": "139649269884",
+          "points": 6473709,
+          "rank": 42
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0413\u0440\u044f\u0437\u043d\u0430\u044f\u0411\u043e\u0440\u043e\u0434\u0430",
+          "playerId": "141627318396",
+          "points": 6423292,
+          "rank": 43
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SoulQBee",
+          "playerId": "128192471157",
+          "points": 6286136,
+          "rank": 44
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Mak-kz",
+          "playerId": "141713793148",
+          "points": 5774625,
+          "rank": 45
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Kstat1",
+          "playerId": "138221199484",
+          "points": 5674769,
+          "rank": 46
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Yzjeyabella",
+          "playerId": "128086679669",
+          "points": 5416847,
+          "rank": 47
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Muhammad35",
+          "playerId": "139233583228",
+          "points": 5387270,
+          "rank": 48
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LlNK",
+          "playerId": "128180199541",
+          "points": 5296624,
+          "rank": 49
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kiki008",
+          "playerId": "127614296181",
+          "points": 5279585,
+          "rank": 50
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vladinarius",
+          "playerId": "137504055420",
+          "points": 4984681,
+          "rank": 51
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ThePunisher000",
+          "playerId": "128006971509",
+          "points": 4983318,
+          "rank": 52
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "robOn8er",
+          "playerId": "126937890933",
+          "points": 4980679,
+          "rank": 53
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Sweatybollocks",
+          "playerId": "127255314549",
+          "points": 4966486,
+          "rank": 54
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Silubur",
+          "playerId": "139981570172",
+          "points": 4954846,
+          "rank": 55
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041b\u0430\u0434\u044c\u044f",
+          "playerId": "138348699772",
+          "points": 4863276,
+          "rank": 56
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DrifterFF66",
+          "playerId": "127442681973",
+          "points": 4802118,
+          "rank": 57
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2013\u2013\u2013D\u2013\u2013\u2013",
+          "playerId": "140855648380",
+          "points": 4659099,
+          "rank": 58
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Wolschebnik",
+          "playerId": "141010649212",
+          "points": 4629305,
+          "rank": 59
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "L1zkaaa",
+          "playerId": "166288507004",
+          "points": 4568393,
+          "rank": 60
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ElkaD",
+          "playerId": "127517065333",
+          "points": 4526552,
+          "rank": 61
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "T92",
+          "playerId": "127915860085",
+          "points": 4473629,
+          "rank": 62
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0410\u0440\u0447\u0438\u0431\u0430\u043b\u0442",
+          "playerId": "141638451324",
+          "points": 4464156,
+          "rank": 63
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Polina\ud83d\udda4",
+          "playerId": "141642907772",
+          "points": 4435715,
+          "rank": 64
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JSP\ud83e\uddbe",
+          "playerId": "128163455093",
+          "points": 4404200,
+          "rank": 65
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "s7r3s",
+          "playerId": "126277779573",
+          "points": 4383477,
+          "rank": 66
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Farittatarstan",
+          "playerId": "140872409212",
+          "points": 4364506,
+          "rank": 67
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "deral",
+          "playerId": "137640673404",
+          "points": 4362858,
+          "rank": 68
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Maihealu",
+          "playerId": "128011370613",
+          "points": 4323835,
+          "rank": 69
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ISAK",
+          "playerId": "140199764092",
+          "points": 4311367,
+          "rank": 70
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "KILLMUNGER",
+          "playerId": "127697789045",
+          "points": 4294111,
+          "rank": 71
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Robsss666666",
+          "playerId": "127964602485",
+          "points": 4254408,
+          "rank": 72
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TonyLoco",
+          "playerId": "125934411893",
+          "points": 4086224,
+          "rank": 73
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sserko",
+          "playerId": "141706952828",
+          "points": 4029934,
+          "rank": 74
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "KekWKratex",
+          "playerId": "139765883004",
+          "points": 4013913,
+          "rank": 75
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Torro75",
+          "playerId": "128120569973",
+          "points": 3993864,
+          "rank": 76
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "CRUtheCAR",
+          "playerId": "127750520949",
+          "points": 3908930,
+          "rank": 77
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LokoFeN",
+          "playerId": "127574384757",
+          "points": 3897768,
+          "rank": 78
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DarioG",
+          "playerId": "126277591157",
+          "points": 3890443,
+          "rank": 79
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Hyperdermic",
+          "playerId": "126498824309",
+          "points": 3854687,
+          "rank": 80
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MTC66",
+          "playerId": "127724683381",
+          "points": 3848941,
+          "rank": 81
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Apparatchik",
+          "playerId": "157173571701",
+          "points": 3835030,
+          "rank": 82
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Dewellswings",
+          "playerId": "126787027061",
+          "points": 3795110,
+          "rank": 83
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sanzh0",
+          "playerId": "137970245756",
+          "points": 3782869,
+          "rank": 84
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "antono1",
+          "playerId": "126054391925",
+          "points": 3770960,
+          "rank": 85
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "TIIGR",
+          "playerId": "137409765500",
+          "points": 3680250,
+          "rank": 86
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LouD70",
+          "playerId": "126324334709",
+          "points": 3623800,
+          "rank": 87
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Burattino",
+          "playerId": "139528650876",
+          "points": 3616928,
+          "rank": 88
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "jjbeast",
+          "playerId": "126997692533",
+          "points": 3384594,
+          "rank": 89
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Benjy111",
+          "playerId": "127167086709",
+          "points": 3358758,
+          "rank": 90
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "soupkilla",
+          "playerId": "128011755637",
+          "points": 3270360,
+          "rank": 91
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MSG-Rev",
+          "playerId": "128085786741",
+          "points": 3254212,
+          "rank": 92
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Brotherman",
+          "playerId": "127073353845",
+          "points": 3253986,
+          "rank": 93
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Baha1987",
+          "playerId": "139922882684",
+          "points": 3251623,
+          "rank": 94
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Scrapper125",
+          "playerId": "126957379701",
+          "points": 3222286,
+          "rank": 95
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RobboUK",
+          "playerId": "127763669109",
+          "points": 3201645,
+          "rank": 96
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "OliKielce",
+          "playerId": "127416320117",
+          "points": 3196009,
+          "rank": 97
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d\u0447",
+          "playerId": "140894085244",
+          "points": 3192957,
+          "rank": 98
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Bezerkers",
+          "playerId": "126562336885",
+          "points": 3099851,
+          "rank": 99
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sever782",
+          "playerId": "138675150972",
+          "points": 3042576,
+          "rank": 100
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JoboL",
+          "playerId": "126818631797",
+          "points": 3007492,
+          "rank": 101
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Daniel7",
+          "playerId": "141503578236",
+          "points": 2942586,
+          "rank": 102
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0441\u0438\u0434\u043e\u0434\u0436\u0438-\u0434\u0443\u0431\u043eshit",
+          "playerId": "137821765756",
+          "points": 2936908,
+          "rank": 103
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jer2026",
+          "playerId": "126520533109",
+          "points": 2929495,
+          "rank": 104
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Nikolai2312",
+          "playerId": "126347485301",
+          "points": 2924708,
+          "rank": 105
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Margo-1",
+          "playerId": "139771879548",
+          "points": 2885244,
+          "rank": 106
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DedKuzmich",
+          "playerId": "141314007164",
+          "points": 2847962,
+          "rank": 107
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "LanKa",
+          "playerId": "138930954364",
+          "points": 2832236,
+          "rank": 108
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LeChU",
+          "playerId": "127764963445",
+          "points": 2777887,
+          "rank": 109
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "patryk8619",
+          "playerId": "126357684341",
+          "points": 2765657,
+          "rank": 110
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "rostnickoff",
+          "playerId": "141553991804",
+          "points": 2702269,
+          "rank": 111
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nikax",
+          "playerId": "126396498037",
+          "points": 2695856,
+          "rank": 112
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u0438\u043f",
+          "playerId": "141644259452",
+          "points": 2690490,
+          "rank": 113
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MrElite",
+          "playerId": "127758499957",
+          "points": 2685900,
+          "rank": 114
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ImranOne",
+          "playerId": "137584820348",
+          "points": 2655840,
+          "rank": 115
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Teksas",
+          "playerId": "140013756540",
+          "points": 2552470,
+          "rank": 116
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "NCC-1701",
+          "playerId": "126092804213",
+          "points": 2520914,
+          "rank": 117
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Encantador",
+          "playerId": "126215954549",
+          "points": 2492424,
+          "rank": 118
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "AcemanReturns",
+          "playerId": "141109084284",
+          "points": 2312035,
+          "rank": 119
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Scorp-6262",
+          "playerId": "139503517820",
+          "points": 2281715,
+          "rank": 120
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zehrag\u00fcmrah",
+          "playerId": "137917448316",
+          "points": 2214794,
+          "rank": 121
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Acapulco",
+          "playerId": "139127939196",
+          "points": 2184818,
+          "rank": 122
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ColinNZ",
+          "playerId": "126069129333",
+          "points": 2076900,
+          "rank": 123
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ReD73",
+          "playerId": "141020364924",
+          "points": 2074928,
+          "rank": 124
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DuhOhoti",
+          "playerId": "141188399228",
+          "points": 1996378,
+          "rank": 125
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u043e\u044f",
+          "playerId": "137423765628",
+          "points": 1970430,
+          "rank": 126
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Cikita",
+          "playerId": "127892086901",
+          "points": 1944379,
+          "rank": 127
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "partas",
+          "playerId": "126173896821",
+          "points": 1890802,
+          "rank": 128
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Uhabina",
+          "playerId": "138444783740",
+          "points": 1890000,
+          "rank": 129
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ginger2",
+          "playerId": "127333703797",
+          "points": 1819734,
+          "rank": 130
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TheSkinWalker",
+          "playerId": "127972982901",
+          "points": 1765577,
+          "rank": 131
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ROBsss3V666",
+          "playerId": "134945456245",
+          "points": 1649318,
+          "rank": 132
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Meekhun55",
+          "playerId": "127248785525",
+          "points": 1566853,
+          "rank": 133
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "WeaponX",
+          "playerId": "126512701557",
+          "points": 1551314,
+          "rank": 134
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ArturoCM",
+          "playerId": "128142401653",
+          "points": 1530426,
+          "rank": 135
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "GOATGANG",
+          "playerId": "125911072885",
+          "points": 1505180,
+          "rank": 136
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "AdrianGuardado",
+          "playerId": "126460108917",
+          "points": 1444987,
+          "rank": 137
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vol831",
+          "playerId": "138808926332",
+          "points": 1424275,
+          "rank": 138
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ISAN",
+          "playerId": "141194788988",
+          "points": 1415771,
+          "rank": 139
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TemoisDaGreat",
+          "playerId": "127814803573",
+          "points": 1413143,
+          "rank": 140
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "HazeWhisper",
+          "playerId": "127616458869",
+          "points": 1411176,
+          "rank": 141
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Igori",
+          "playerId": "140995108988",
+          "points": 1376177,
+          "rank": 142
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "34savages",
+          "playerId": "125937164405",
+          "points": 1346730,
+          "rank": 143
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LizAlbertin",
+          "playerId": "126226915445",
+          "points": 1331186,
+          "rank": 144
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nyc130",
+          "playerId": "125892419701",
+          "points": 1302968,
+          "rank": 145
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Taknado",
+          "playerId": "138549026940",
+          "points": 1285887,
+          "rank": 146
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jalae",
+          "playerId": "126431289461",
+          "points": 1234800,
+          "rank": 147
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PanTofelek",
+          "playerId": "126034870389",
+          "points": 1226374,
+          "rank": 148
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Izhaar",
+          "playerId": "139337777276",
+          "points": 1126055,
+          "rank": 149
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kenzo2001",
+          "playerId": "126811218037",
+          "points": 1102500,
+          "rank": 150
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ronsky",
+          "playerId": "128195330165",
+          "points": 1042736,
+          "rank": 151
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u0430\u0440\u0431\u043e\u043d07",
+          "playerId": "141337428092",
+          "points": 956092,
+          "rank": 152
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sergox",
+          "playerId": "138595442812",
+          "points": 953580,
+          "rank": 153
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "03472485924",
+          "playerId": "127044518005",
+          "points": 749994,
+          "rank": 154
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Biondo",
+          "playerId": "126783701109",
+          "points": 607711,
+          "rank": 155
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u0430\u0433\u043b\u043e\u0435\u041d\u0435\u0431\u043e",
+          "playerId": "138966024316",
+          "points": 600385,
+          "rank": 156
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Trickzor",
+          "playerId": "127483527285",
+          "points": 524790,
+          "rank": 157
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zvr",
+          "playerId": "138225860732",
+          "points": 325500,
+          "rank": 158
+        }
+      ],
+      "4": [
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Clementina",
+          "playerId": "141428088956",
+          "points": 52386686,
+          "rank": 1
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Shafft88",
+          "playerId": "141790208124",
+          "points": 26537760,
+          "rank": 2
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Irek86",
+          "playerId": "138436149372",
+          "points": 25129616,
+          "rank": 3
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Silubur",
+          "playerId": "139981570172",
+          "points": 24433326,
+          "rank": 4
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Austen",
+          "playerId": "127810953333",
+          "points": 23630980,
+          "rank": 5
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u043e\u0447\u043d\u0430\u044f\u2022\u0444\u0443\u0440\u0438\u044f",
+          "playerId": "137491595388",
+          "points": 22074698,
+          "rank": 6
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u044e\u043d\u044f-23",
+          "playerId": "139662090364",
+          "points": 21527238,
+          "rank": 7
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SoulQBee",
+          "playerId": "128192471157",
+          "points": 19974406,
+          "rank": 8
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Fury73",
+          "playerId": "127788490869",
+          "points": 19753074,
+          "rank": 9
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Burattino",
+          "playerId": "139528650876",
+          "points": 19327148,
+          "rank": 10
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "A\u043c\u0444\u0435\u0442\u0430\u043c\u0438\u043d",
+          "playerId": "139910684796",
+          "points": 19272586,
+          "rank": 11
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Wolschebnik",
+          "playerId": "141010649212",
+          "points": 18874782,
+          "rank": 12
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0414\u0436\u0435\u043a\u0441\u043e\u043d47",
+          "playerId": "141348847740",
+          "points": 18680396,
+          "rank": 13
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vovanuchx",
+          "playerId": "139939233916",
+          "points": 18539982,
+          "rank": 14
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d\u0447",
+          "playerId": "140894085244",
+          "points": 18373742,
+          "rank": 15
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0422\u043e\u043b\u043f\u0430\u0435\u0436\u0438\u043a\u043e\u0432",
+          "playerId": "141277364348",
+          "points": 18244338,
+          "rank": 16
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "TIIGR",
+          "playerId": "137409765500",
+          "points": 18075360,
+          "rank": 17
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DedKuzmich",
+          "playerId": "141314007164",
+          "points": 17744680,
+          "rank": 18
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2591ST\u211d\u265e\u2115GER\u2591",
+          "playerId": "141562265724",
+          "points": 17270952,
+          "rank": 19
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ZiGGLar-Khan-28",
+          "playerId": "127089991797",
+          "points": 16836972,
+          "rank": 20
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "T92",
+          "playerId": "127915860085",
+          "points": 16321918,
+          "rank": 21
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Barosanu",
+          "playerId": "126196973685",
+          "points": 15716398,
+          "rank": 22
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0438\u0448\u0430\u041b\u0435\u043d\u0438\u043d",
+          "playerId": "139642503292",
+          "points": 15713004,
+          "rank": 23
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kiki008",
+          "playerId": "127614296181",
+          "points": 15701818,
+          "rank": 24
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "annabree",
+          "playerId": "170199982204",
+          "points": 15514326,
+          "rank": 25
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "3rd",
+          "playerId": "127141199989",
+          "points": 15361016,
+          "rank": 26
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vol831",
+          "playerId": "138808926332",
+          "points": 15311854,
+          "rank": 27
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "edik08",
+          "playerId": "141282394236",
+          "points": 15189506,
+          "rank": 28
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "fpsmaster63",
+          "playerId": "139886575740",
+          "points": 15114952,
+          "rank": 29
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "KekWKratex",
+          "playerId": "139765883004",
+          "points": 14513074,
+          "rank": 30
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0413\u0440\u044f\u0437\u043d\u0430\u044f\u0411\u043e\u0440\u043e\u0434\u0430",
+          "playerId": "141627318396",
+          "points": 14391154,
+          "rank": 31
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LizAlbertin",
+          "playerId": "126226915445",
+          "points": 14313477,
+          "rank": 32
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "BoGRaT",
+          "playerId": "138899570812",
+          "points": 14191200,
+          "rank": 33
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "iva4a",
+          "playerId": "140701024380",
+          "points": 13832908,
+          "rank": 34
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DzenPro",
+          "playerId": "137887744124",
+          "points": 13370778,
+          "rank": 35
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MTC66",
+          "playerId": "127724683381",
+          "points": 13192440,
+          "rank": 36
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "aleks0ndr",
+          "playerId": "138262380668",
+          "points": 12954564,
+          "rank": 37
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "GaladrielMorgoth",
+          "playerId": "138991657077",
+          "points": 12905650,
+          "rank": 38
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "uselessone",
+          "playerId": "140978528380",
+          "points": 12861402,
+          "rank": 39
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sserko",
+          "playerId": "141706952828",
+          "points": 12554692,
+          "rank": 40
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "D\u0e19\u00f4N\u0e19\u212d",
+          "playerId": "125859528821",
+          "points": 12422896,
+          "rank": 41
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "OliKielce",
+          "playerId": "127416320117",
+          "points": 12181216,
+          "rank": 42
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Sweatybollocks",
+          "playerId": "127255314549",
+          "points": 12019678,
+          "rank": 43
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TonyLoco",
+          "playerId": "125934411893",
+          "points": 11895630,
+          "rank": 44
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RedSectorA",
+          "playerId": "127849259125",
+          "points": 11848596,
+          "rank": 45
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nikax",
+          "playerId": "126396498037",
+          "points": 11782300,
+          "rank": 46
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "antono1",
+          "playerId": "126054391925",
+          "points": 11445502,
+          "rank": 47
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Vladinarius",
+          "playerId": "137504055420",
+          "points": 11423946,
+          "rank": 48
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0410\u0440\u0447\u0438\u0431\u0430\u043b\u0442",
+          "playerId": "141638451324",
+          "points": 11382200,
+          "rank": 49
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Acapulco",
+          "playerId": "139127939196",
+          "points": 11094092,
+          "rank": 50
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Yzjeyabella",
+          "playerId": "128086679669",
+          "points": 11089612,
+          "rank": 51
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "konyara",
+          "playerId": "138151370876",
+          "points": 11036246,
+          "rank": 52
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Scorp-6262",
+          "playerId": "139503517820",
+          "points": 11011049,
+          "rank": 53
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0415\u0433\u0435\u0440\u044c1",
+          "playerId": "140623741052",
+          "points": 9665618,
+          "rank": 54
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041b\u0430\u0434\u044c\u044f",
+          "playerId": "138348699772",
+          "points": 9560096,
+          "rank": 55
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Damaqe",
+          "playerId": "138846552188",
+          "points": 9461384,
+          "rank": 56
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ThePunisher000",
+          "playerId": "128006971509",
+          "points": 9323338,
+          "rank": 57
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "rostnickoff",
+          "playerId": "141553991804",
+          "points": 9297052,
+          "rank": 58
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Assassin888",
+          "playerId": "141872283772",
+          "points": 9296500,
+          "rank": 59
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "robOn8er",
+          "playerId": "126937890933",
+          "points": 9215548,
+          "rank": 60
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Brotherman",
+          "playerId": "127073353845",
+          "points": 9149068,
+          "rank": 61
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ggens",
+          "playerId": "141728809084",
+          "points": 9087278,
+          "rank": 62
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PiggysPops",
+          "playerId": "128175333493",
+          "points": 9036516,
+          "rank": 63
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "CommanderNoname",
+          "playerId": "141346775164",
+          "points": 8870854,
+          "rank": 64
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Polina\ud83d\udda4",
+          "playerId": "141642907772",
+          "points": 8781408,
+          "rank": 65
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sash\u0430Q",
+          "playerId": "141321519228",
+          "points": 8673000,
+          "rank": 66
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Koulbloodid",
+          "playerId": "125954441333",
+          "points": 8671796,
+          "rank": 67
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "RazrStorm",
+          "playerId": "140178653308",
+          "points": 8513310,
+          "rank": 68
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "CRUtheCAR",
+          "playerId": "127750520949",
+          "points": 8465280,
+          "rank": 69
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "promo",
+          "playerId": "140737339516",
+          "points": 8464738,
+          "rank": 70
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u2013\u2013\u2013D\u2013\u2013\u2013",
+          "playerId": "140855648380",
+          "points": 8309816,
+          "rank": 71
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Dewellswings",
+          "playerId": "126787027061",
+          "points": 8258750,
+          "rank": 72
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JoboL",
+          "playerId": "126818631797",
+          "points": 8231350,
+          "rank": 73
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "34savages",
+          "playerId": "125937164405",
+          "points": 8116720,
+          "rank": 74
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sever782",
+          "playerId": "138675150972",
+          "points": 8075622,
+          "rank": 75
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "SZ37",
+          "playerId": "127356977269",
+          "points": 8017096,
+          "rank": 76
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ArturoCM",
+          "playerId": "128142401653",
+          "points": 8003915,
+          "rank": 77
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Sanzh0",
+          "playerId": "137970245756",
+          "points": 7933562,
+          "rank": 78
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Benjy111",
+          "playerId": "127167086709",
+          "points": 7853236,
+          "rank": 79
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Macee",
+          "playerId": "127409709173",
+          "points": 7672930,
+          "rank": 80
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0418\u0431\u0440\u043e\u0445\u0438\u043c",
+          "playerId": "139649269884",
+          "points": 7491270,
+          "rank": 81
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "L1zkaaa",
+          "playerId": "166288507004",
+          "points": 7475992,
+          "rank": 82
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ElkaD",
+          "playerId": "127517065333",
+          "points": 7453258,
+          "rank": 83
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Apparatchik",
+          "playerId": "157173571701",
+          "points": 7444000,
+          "rank": 84
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "deral",
+          "playerId": "137640673404",
+          "points": 7442134,
+          "rank": 85
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Uhabina",
+          "playerId": "138444783740",
+          "points": 7339036,
+          "rank": 86
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Torro75",
+          "playerId": "128120569973",
+          "points": 7337424,
+          "rank": 87
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LlNK",
+          "playerId": "128180199541",
+          "points": 7333094,
+          "rank": 88
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "RobboUK",
+          "playerId": "127763669109",
+          "points": 7316290,
+          "rank": 89
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DuhOhoti",
+          "playerId": "141188399228",
+          "points": 7132200,
+          "rank": 90
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DarioG",
+          "playerId": "126277591157",
+          "points": 6733900,
+          "rank": 91
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "kKarma",
+          "playerId": "137783345276",
+          "points": 6363136,
+          "rank": 92
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MSG-Rev",
+          "playerId": "128085786741",
+          "points": 6348808,
+          "rank": 93
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "partas",
+          "playerId": "126173896821",
+          "points": 5549530,
+          "rank": 94
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Chillen",
+          "playerId": "126890942581",
+          "points": 5506886,
+          "rank": 95
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Robsss666666",
+          "playerId": "127964602485",
+          "points": 5293880,
+          "rank": 96
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LouD70",
+          "playerId": "126324334709",
+          "points": 5267179,
+          "rank": 97
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Kstat1",
+          "playerId": "138221199484",
+          "points": 4935688,
+          "rank": 98
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "patryk8619",
+          "playerId": "126357684341",
+          "points": 4862116,
+          "rank": 99
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Nikolai2312",
+          "playerId": "126347485301",
+          "points": 4822902,
+          "rank": 100
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "s7r3s",
+          "playerId": "126277779573",
+          "points": 4717184,
+          "rank": 101
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0441\u0438\u0434\u043e\u0434\u0436\u0438-\u0434\u0443\u0431\u043eshit",
+          "playerId": "137821765756",
+          "points": 4683018,
+          "rank": 102
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ISAK",
+          "playerId": "140199764092",
+          "points": 4455993,
+          "rank": 103
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "DrifterFF66",
+          "playerId": "127442681973",
+          "points": 4294262,
+          "rank": 104
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "NANY",
+          "playerId": "126654865525",
+          "points": 4148502,
+          "rank": 105
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Daniel7",
+          "playerId": "141503578236",
+          "points": 4111678,
+          "rank": 106
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "AdrianGuardado",
+          "playerId": "126460108917",
+          "points": 4079760,
+          "rank": 107
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Trickzor",
+          "playerId": "127483527285",
+          "points": 4062690,
+          "rank": 108
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DRG70",
+          "playerId": "141044613244",
+          "points": 4043140,
+          "rank": 109
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ReD73",
+          "playerId": "141020364924",
+          "points": 3967354,
+          "rank": 110
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "JSP\ud83e\uddbe",
+          "playerId": "128163455093",
+          "points": 3746636,
+          "rank": 111
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jalae",
+          "playerId": "126431289461",
+          "points": 3723923,
+          "rank": 112
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ImranOne",
+          "playerId": "137584820348",
+          "points": 3691316,
+          "rank": 113
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u043e\u044f",
+          "playerId": "137423765628",
+          "points": 3644644,
+          "rank": 114
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Scrapper125",
+          "playerId": "126957379701",
+          "points": 3594182,
+          "rank": 115
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Farittatarstan",
+          "playerId": "140872409212",
+          "points": 3191518,
+          "rank": 116
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Hyperdermic",
+          "playerId": "126498824309",
+          "points": 3139644,
+          "rank": 117
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "NCC-1701",
+          "playerId": "126092804213",
+          "points": 3111788,
+          "rank": 118
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041c\u0430\u043d\u0438\u043f",
+          "playerId": "141644259452",
+          "points": 3028278,
+          "rank": 119
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "PanTofelek",
+          "playerId": "126034870389",
+          "points": 3013382,
+          "rank": 120
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Maihealu",
+          "playerId": "128011370613",
+          "points": 3009932,
+          "rank": 121
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "MrElite",
+          "playerId": "127758499957",
+          "points": 2928300,
+          "rank": 122
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zehrag\u00fcmrah",
+          "playerId": "137917448316",
+          "points": 2758775,
+          "rank": 123
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Jer2026",
+          "playerId": "126520533109",
+          "points": 2686133,
+          "rank": 124
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "KILLMUNGER",
+          "playerId": "127697789045",
+          "points": 2616728,
+          "rank": 125
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Muhammad35",
+          "playerId": "139233583228",
+          "points": 2573718,
+          "rank": 126
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TheSkinWalker",
+          "playerId": "127972982901",
+          "points": 2562296,
+          "rank": 127
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Teksas",
+          "playerId": "140013756540",
+          "points": 2450000,
+          "rank": 128
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "jjbeast",
+          "playerId": "126997692533",
+          "points": 2193594,
+          "rank": 129
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ROBsss3V666",
+          "playerId": "134945456245",
+          "points": 2168576,
+          "rank": 130
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Bezerkers",
+          "playerId": "126562336885",
+          "points": 1732856,
+          "rank": 131
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Igori",
+          "playerId": "140995108988",
+          "points": 1656346,
+          "rank": 132
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "VictorY",
+          "playerId": "127490752629",
+          "points": 1629252,
+          "rank": 133
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LokoFeN",
+          "playerId": "127574384757",
+          "points": 1581528,
+          "rank": 134
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "LanKa",
+          "playerId": "138930954364",
+          "points": 1366888,
+          "rank": 135
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "ColinNZ",
+          "playerId": "126069129333",
+          "points": 1275954,
+          "rank": 136
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Taknado",
+          "playerId": "138549026940",
+          "points": 1252636,
+          "rank": 137
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Encantador",
+          "playerId": "126215954549",
+          "points": 1243188,
+          "rank": 138
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ronsky",
+          "playerId": "128195330165",
+          "points": 1235985,
+          "rank": 139
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "ISAN",
+          "playerId": "141194788988",
+          "points": 1228140,
+          "rank": 140
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "AlexandrU",
+          "playerId": "126345265269",
+          "points": 1163258,
+          "rank": 141
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u0421\u0430\u0440\u0431\u043e\u043d07",
+          "playerId": "141337428092",
+          "points": 852000,
+          "rank": 142
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "GOATGANG",
+          "playerId": "125911072885",
+          "points": 809453,
+          "rank": 143
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Biondo",
+          "playerId": "126783701109",
+          "points": 787181,
+          "rank": 144
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "WeaponX",
+          "playerId": "126512701557",
+          "points": 749304,
+          "rank": 145
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "\u041d\u0430\u0433\u043b\u043e\u0435\u041d\u0435\u0431\u043e",
+          "playerId": "138966024316",
+          "points": 629964,
+          "rank": 146
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Ginger2",
+          "playerId": "127333703797",
+          "points": 613655,
+          "rank": 147
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Mak-kz",
+          "playerId": "141713793148",
+          "points": 610000,
+          "rank": 148
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "nyc130",
+          "playerId": "125892419701",
+          "points": 570644,
+          "rank": 149
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "LeChU",
+          "playerId": "127764963445",
+          "points": 566150,
+          "rank": 150
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Izhaar",
+          "playerId": "139337777276",
+          "points": 527093,
+          "rank": 151
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "DANNXOVER",
+          "playerId": "139869905020",
+          "points": 524768,
+          "rank": 152
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Baha1987",
+          "playerId": "139922882684",
+          "points": 421510,
+          "rank": 153
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "HazeWhisper",
+          "playerId": "127616458869",
+          "points": 392744,
+          "rank": 154
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "03472485924",
+          "playerId": "127044518005",
+          "points": 299362,
+          "rank": 155
+        },
+        {
+          "allianceId": "35432",
+          "allianceName": "DEADZONE",
+          "allianceSide": "opponent",
+          "allianceTag": "DEZN",
+          "player": "Zvr",
+          "playerId": "138225860732",
+          "points": 193661,
+          "rank": 156
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "TemoisDaGreat",
+          "playerId": "127814803573",
+          "points": 159998,
+          "rank": 157
+        },
+        {
+          "allianceId": "32221",
+          "allianceName": "NowaPolandia",
+          "allianceSide": "own",
+          "allianceTag": "P2MP",
+          "player": "Kenzo2001",
+          "playerId": "126811218037",
+          "points": 4000,
+          "rank": 158
+        }
+      ]
+    },
+    "opponent": {
+      "name": "DEADZONE",
+      "serverId": "124",
+      "tag": "DEZN",
+      "todayScore": 438390433,
+      "unionId": "35432"
+    },
+    "own": {
+      "name": "NowaPolandia",
+      "serverId": "117",
+      "tag": "P2MP",
+      "todayScore": 305066384,
+      "unionId": "32221"
+    },
+    "server": "117",
+    "viewer": "157173571701",
+    "week": [
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Irek86",
+        "playerId": "138436149372",
+        "points": 129966832,
+        "rank": 1
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Clementina",
+        "playerId": "141428088956",
+        "points": 121319459,
+        "rank": 2
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Shafft88",
+        "playerId": "141790208124",
+        "points": 80588359,
+        "rank": 3
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "uselessone",
+        "playerId": "140978528380",
+        "points": 74257700,
+        "rank": 4
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041d\u043e\u0447\u043d\u0430\u044f\u2022\u0444\u0443\u0440\u0438\u044f",
+        "playerId": "137491595388",
+        "points": 71811883,
+        "rank": 5
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "konyara",
+        "playerId": "138151370876",
+        "points": 71362967,
+        "rank": 6
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Silubur",
+        "playerId": "139981570172",
+        "points": 70750009,
+        "rank": 7
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Austen",
+        "playerId": "127810953333",
+        "points": 68939989,
+        "rank": 8
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "edik08",
+        "playerId": "141282394236",
+        "points": 61729221,
+        "rank": 9
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "promo",
+        "playerId": "140737339516",
+        "points": 58645951,
+        "rank": 10
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "ggens",
+        "playerId": "141728809084",
+        "points": 57121705,
+        "rank": 11
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041c\u0438\u0448\u0430\u041b\u0435\u043d\u0438\u043d",
+        "playerId": "139642503292",
+        "points": 56058489,
+        "rank": 12
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041c\u0430\u043d\u044e\u043d\u044f-23",
+        "playerId": "139662090364",
+        "points": 53754680,
+        "rank": 13
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "A\u043c\u0444\u0435\u0442\u0430\u043c\u0438\u043d",
+        "playerId": "139910684796",
+        "points": 52965636,
+        "rank": 14
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Vovanuchx",
+        "playerId": "139939233916",
+        "points": 52677950,
+        "rank": 15
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0422\u043e\u043b\u043f\u0430\u0435\u0436\u0438\u043a\u043e\u0432",
+        "playerId": "141277364348",
+        "points": 51100540,
+        "rank": 16
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "iva4a",
+        "playerId": "140701024380",
+        "points": 51059096,
+        "rank": 17
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "fpsmaster63",
+        "playerId": "139886575740",
+        "points": 49865340,
+        "rank": 18
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ZiGGLar-Khan-28",
+        "playerId": "127089991797",
+        "points": 49385353,
+        "rank": 19
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "3rd",
+        "playerId": "127141199989",
+        "points": 48972444,
+        "rank": 20
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "SoulQBee",
+        "playerId": "128192471157",
+        "points": 48308960,
+        "rank": 21
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u2591ST\u211d\u265e\u2115GER\u2591",
+        "playerId": "141562265724",
+        "points": 47485066,
+        "rank": 22
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0414\u0436\u0435\u043a\u0441\u043e\u043d47",
+        "playerId": "141348847740",
+        "points": 47058686,
+        "rank": 23
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "RedSectorA",
+        "playerId": "127849259125",
+        "points": 46723538,
+        "rank": 24
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Wolschebnik",
+        "playerId": "141010649212",
+        "points": 46331395,
+        "rank": 25
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "BoGRaT",
+        "playerId": "138899570812",
+        "points": 46036459,
+        "rank": 26
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Damaqe",
+        "playerId": "138846552188",
+        "points": 44146228,
+        "rank": 27
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "aleks0ndr",
+        "playerId": "138262380668",
+        "points": 43982879,
+        "rank": 28
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Fury73",
+        "playerId": "127788490869",
+        "points": 43655619,
+        "rank": 29
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "TIIGR",
+        "playerId": "137409765500",
+        "points": 43410458,
+        "rank": 30
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Barosanu",
+        "playerId": "126196973685",
+        "points": 43279066,
+        "rank": 31
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "T92",
+        "playerId": "127915860085",
+        "points": 43040213,
+        "rank": 32
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "RazrStorm",
+        "playerId": "140178653308",
+        "points": 41985942,
+        "rank": 33
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "annabree",
+        "playerId": "170199982204",
+        "points": 41362182,
+        "rank": 34
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "DzenPro",
+        "playerId": "137887744124",
+        "points": 41012702,
+        "rank": 35
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "TonyLoco",
+        "playerId": "125934411893",
+        "points": 40821079,
+        "rank": 36
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Sash\u0430Q",
+        "playerId": "141321519228",
+        "points": 40534765,
+        "rank": 37
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Burattino",
+        "playerId": "139528650876",
+        "points": 40105324,
+        "rank": 38
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Acapulco",
+        "playerId": "139127939196",
+        "points": 39881430,
+        "rank": 39
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Kiki008",
+        "playerId": "127614296181",
+        "points": 39157324,
+        "rank": 40
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0413\u0440\u044f\u0437\u043d\u0430\u044f\u0411\u043e\u0440\u043e\u0434\u0430",
+        "playerId": "141627318396",
+        "points": 38814166,
+        "rank": 41
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "KekWKratex",
+        "playerId": "139765883004",
+        "points": 38670472,
+        "rank": 42
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Sweatybollocks",
+        "playerId": "127255314549",
+        "points": 38642895,
+        "rank": 43
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "DedKuzmich",
+        "playerId": "141314007164",
+        "points": 38626568,
+        "rank": 44
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "antono1",
+        "playerId": "126054391925",
+        "points": 38512252,
+        "rank": 45
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0415\u0433\u0435\u0440\u044c1",
+        "playerId": "140623741052",
+        "points": 38382590,
+        "rank": 46
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Yzjeyabella",
+        "playerId": "128086679669",
+        "points": 37194037,
+        "rank": 47
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "CommanderNoname",
+        "playerId": "141346775164",
+        "points": 36732181,
+        "rank": 48
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "GaladrielMorgoth",
+        "playerId": "138991657077",
+        "points": 36079269,
+        "rank": 49
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Vladinarius",
+        "playerId": "137504055420",
+        "points": 35743964,
+        "rank": 50
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ThePunisher000",
+        "playerId": "128006971509",
+        "points": 35326565,
+        "rank": 51
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Assassin888",
+        "playerId": "141872283772",
+        "points": 34404006,
+        "rank": 52
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "OliKielce",
+        "playerId": "127416320117",
+        "points": 34102757,
+        "rank": 53
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Macee",
+        "playerId": "127409709173",
+        "points": 33513402,
+        "rank": 54
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "SZ37",
+        "playerId": "127356977269",
+        "points": 33181914,
+        "rank": 55
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0418\u0431\u0440\u043e\u0445\u0438\u043c",
+        "playerId": "139649269884",
+        "points": 33109301,
+        "rank": 56
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u2013\u2013\u2013D\u2013\u2013\u2013",
+        "playerId": "140855648380",
+        "points": 31681516,
+        "rank": 57
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d\u0447",
+        "playerId": "140894085244",
+        "points": 31506630,
+        "rank": 58
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "PiggysPops",
+        "playerId": "128175333493",
+        "points": 31224583,
+        "rank": 59
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Polina\ud83d\udda4",
+        "playerId": "141642907772",
+        "points": 31090191,
+        "rank": 60
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "robOn8er",
+        "playerId": "126937890933",
+        "points": 30517229,
+        "rank": 61
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "D\u0e19\u00f4N\u0e19\u212d",
+        "playerId": "125859528821",
+        "points": 30433698,
+        "rank": 62
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Sserko",
+        "playerId": "141706952828",
+        "points": 30291885,
+        "rank": 63
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Sanzh0",
+        "playerId": "137970245756",
+        "points": 30134406,
+        "rank": 64
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "CRUtheCAR",
+        "playerId": "127750520949",
+        "points": 30095024,
+        "rank": 65
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "LlNK",
+        "playerId": "128180199541",
+        "points": 29177716,
+        "rank": 66
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "KILLMUNGER",
+        "playerId": "127697789045",
+        "points": 29061546,
+        "rank": 67
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0410\u0440\u0447\u0438\u0431\u0430\u043b\u0442",
+        "playerId": "141638451324",
+        "points": 28922854,
+        "rank": 68
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041b\u0430\u0434\u044c\u044f",
+        "playerId": "138348699772",
+        "points": 28755895,
+        "rank": 69
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "MTC66",
+        "playerId": "127724683381",
+        "points": 28493659,
+        "rank": 70
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Koulbloodid",
+        "playerId": "125954441333",
+        "points": 28166122,
+        "rank": 71
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "deral",
+        "playerId": "137640673404",
+        "points": 27847984,
+        "rank": 72
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "s7r3s",
+        "playerId": "126277779573",
+        "points": 27598152,
+        "rank": 73
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Dewellswings",
+        "playerId": "126787027061",
+        "points": 27427779,
+        "rank": 74
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Sever782",
+        "playerId": "138675150972",
+        "points": 27234503,
+        "rank": 75
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "rostnickoff",
+        "playerId": "141553991804",
+        "points": 27020803,
+        "rank": 76
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Benjy111",
+        "playerId": "127167086709",
+        "points": 26966399,
+        "rank": 77
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "DuhOhoti",
+        "playerId": "141188399228",
+        "points": 26955273,
+        "rank": 78
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "MSG-Rev",
+        "playerId": "128085786741",
+        "points": 26856453,
+        "rank": 79
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Farittatarstan",
+        "playerId": "140872409212",
+        "points": 26844124,
+        "rank": 80
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Torro75",
+        "playerId": "128120569973",
+        "points": 26280279,
+        "rank": 81
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "DRG70",
+        "playerId": "141044613244",
+        "points": 26134618,
+        "rank": 82
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "L1zkaaa",
+        "playerId": "166288507004",
+        "points": 26115922,
+        "rank": 83
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "LouD70",
+        "playerId": "126324334709",
+        "points": 26030145,
+        "rank": 84
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "nikax",
+        "playerId": "126396498037",
+        "points": 25932385,
+        "rank": 85
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Brotherman",
+        "playerId": "127073353845",
+        "points": 25695201,
+        "rank": 86
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Vol831",
+        "playerId": "138808926332",
+        "points": 25679191,
+        "rank": 87
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "RobboUK",
+        "playerId": "127763669109",
+        "points": 24699599,
+        "rank": 88
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "NANY",
+        "playerId": "126654865525",
+        "points": 24536136,
+        "rank": 89
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "JoboL",
+        "playerId": "126818631797",
+        "points": 24129618,
+        "rank": 90
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "DrifterFF66",
+        "playerId": "127442681973",
+        "points": 23689271,
+        "rank": 91
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Uhabina",
+        "playerId": "138444783740",
+        "points": 23551909,
+        "rank": 92
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ElkaD",
+        "playerId": "127517065333",
+        "points": 23416485,
+        "rank": 93
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Teksas",
+        "playerId": "140013756540",
+        "points": 23313379,
+        "rank": 94
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "JSP\ud83e\uddbe",
+        "playerId": "128163455093",
+        "points": 22758411,
+        "rank": 95
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Scorp-6262",
+        "playerId": "139503517820",
+        "points": 22161645,
+        "rank": 96
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "partas",
+        "playerId": "126173896821",
+        "points": 21459993,
+        "rank": 97
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "DarioG",
+        "playerId": "126277591157",
+        "points": 21364171,
+        "rank": 98
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Kstat1",
+        "playerId": "138221199484",
+        "points": 20907626,
+        "rank": 99
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "ReD73",
+        "playerId": "141020364924",
+        "points": 20874530,
+        "rank": 100
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Robsss666666",
+        "playerId": "127964602485",
+        "points": 19917759,
+        "rank": 101
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "ImranOne",
+        "playerId": "137584820348",
+        "points": 19844609,
+        "rank": 102
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Muhammad35",
+        "playerId": "139233583228",
+        "points": 19444924,
+        "rank": 103
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "LizAlbertin",
+        "playerId": "126226915445",
+        "points": 19402455,
+        "rank": 104
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "PanTofelek",
+        "playerId": "126034870389",
+        "points": 19293174,
+        "rank": 105
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Chillen",
+        "playerId": "126890942581",
+        "points": 19257029,
+        "rank": 106
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Apparatchik",
+        "playerId": "157173571701",
+        "points": 18945975,
+        "rank": 107
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Maihealu",
+        "playerId": "128011370613",
+        "points": 18779454,
+        "rank": 108
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "MrElite",
+        "playerId": "127758499957",
+        "points": 18684019,
+        "rank": 109
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Daniel7",
+        "playerId": "141503578236",
+        "points": 18175281,
+        "rank": 110
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041c\u0430\u043d\u0438\u043f",
+        "playerId": "141644259452",
+        "points": 17342807,
+        "rank": 111
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Trickzor",
+        "playerId": "127483527285",
+        "points": 17052342,
+        "rank": 112
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "patryk8619",
+        "playerId": "126357684341",
+        "points": 16844228,
+        "rank": 113
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "AdrianGuardado",
+        "playerId": "126460108917",
+        "points": 16808936,
+        "rank": 114
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Nikolai2312",
+        "playerId": "126347485301",
+        "points": 16595604,
+        "rank": 115
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Baha1987",
+        "playerId": "139922882684",
+        "points": 16564203,
+        "rank": 116
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0421\u043e\u044f",
+        "playerId": "137423765628",
+        "points": 16458420,
+        "rank": 117
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Mak-kz",
+        "playerId": "141713793148",
+        "points": 16313143,
+        "rank": 118
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "LokoFeN",
+        "playerId": "127574384757",
+        "points": 15692181,
+        "rank": 119
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "kKarma",
+        "playerId": "137783345276",
+        "points": 15607026,
+        "rank": 120
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ArturoCM",
+        "playerId": "128142401653",
+        "points": 15481583,
+        "rank": 121
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Hyperdermic",
+        "playerId": "126498824309",
+        "points": 14916161,
+        "rank": 122
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0441\u0438\u0434\u043e\u0434\u0436\u0438-\u0434\u0443\u0431\u043eshit",
+        "playerId": "137821765756",
+        "points": 14842824,
+        "rank": 123
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "34savages",
+        "playerId": "125937164405",
+        "points": 14431453,
+        "rank": 124
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Meekhun55",
+        "playerId": "127248785525",
+        "points": 14197582,
+        "rank": 125
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "NCC-1701",
+        "playerId": "126092804213",
+        "points": 14103698,
+        "rank": 126
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Scrapper125",
+        "playerId": "126957379701",
+        "points": 13901604,
+        "rank": 127
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Jer2026",
+        "playerId": "126520533109",
+        "points": 13425350,
+        "rank": 128
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "LeChU",
+        "playerId": "127764963445",
+        "points": 13104994,
+        "rank": 129
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Zehrag\u00fcmrah",
+        "playerId": "137917448316",
+        "points": 12752052,
+        "rank": 130
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "LanKa",
+        "playerId": "138930954364",
+        "points": 12745952,
+        "rank": 131
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "jjbeast",
+        "playerId": "126997692533",
+        "points": 12382603,
+        "rank": 132
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ROBsss3V666",
+        "playerId": "134945456245",
+        "points": 11852719,
+        "rank": 133
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ColinNZ",
+        "playerId": "126069129333",
+        "points": 11536044,
+        "rank": 134
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Jalae",
+        "playerId": "126431289461",
+        "points": 11279483,
+        "rank": 135
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Bezerkers",
+        "playerId": "126562336885",
+        "points": 11240580,
+        "rank": 136
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Cikita",
+        "playerId": "127892086901",
+        "points": 11221498,
+        "rank": 137
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "HazeWhisper",
+        "playerId": "127616458869",
+        "points": 11181831,
+        "rank": 138
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "TheSkinWalker",
+        "playerId": "127972982901",
+        "points": 11066715,
+        "rank": 139
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "WeaponX",
+        "playerId": "126512701557",
+        "points": 10927578,
+        "rank": 140
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "AlexandrU",
+        "playerId": "126345265269",
+        "points": 10685391,
+        "rank": 141
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Margo-1",
+        "playerId": "139771879548",
+        "points": 10246663,
+        "rank": 142
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "ISAK",
+        "playerId": "140199764092",
+        "points": 9588635,
+        "rank": 143
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "ISAN",
+        "playerId": "141194788988",
+        "points": 9114929,
+        "rank": 144
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Encantador",
+        "playerId": "126215954549",
+        "points": 8602039,
+        "rank": 145
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u0421\u0430\u0440\u0431\u043e\u043d07",
+        "playerId": "141337428092",
+        "points": 8401529,
+        "rank": 146
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Taknado",
+        "playerId": "138549026940",
+        "points": 8396823,
+        "rank": 147
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Igori",
+        "playerId": "140995108988",
+        "points": 8104528,
+        "rank": 148
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Ginger2",
+        "playerId": "127333703797",
+        "points": 8043559,
+        "rank": 149
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "VictorY",
+        "playerId": "127490752629",
+        "points": 7649262,
+        "rank": 150
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "AcemanReturns",
+        "playerId": "141109084284",
+        "points": 7271241,
+        "rank": 151
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "soupkilla",
+        "playerId": "128011755637",
+        "points": 6947876,
+        "rank": 152
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "TemoisDaGreat",
+        "playerId": "127814803573",
+        "points": 6461638,
+        "rank": 153
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "nyc130",
+        "playerId": "125892419701",
+        "points": 6240823,
+        "rank": 154
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Izhaar",
+        "playerId": "139337777276",
+        "points": 5603041,
+        "rank": 155
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Kenzo2001",
+        "playerId": "126811218037",
+        "points": 5594219,
+        "rank": 156
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "GOATGANG",
+        "playerId": "125911072885",
+        "points": 4888586,
+        "rank": 157
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Ronsky",
+        "playerId": "128195330165",
+        "points": 4712020,
+        "rank": 158
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "03472485924",
+        "playerId": "127044518005",
+        "points": 4048051,
+        "rank": 159
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "\u041d\u0430\u0433\u043b\u043e\u0435\u041d\u0435\u0431\u043e",
+        "playerId": "138966024316",
+        "points": 3314449,
+        "rank": 160
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Sergox",
+        "playerId": "138595442812",
+        "points": 3299691,
+        "rank": 161
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "Biondo",
+        "playerId": "126783701109",
+        "points": 3117558,
+        "rank": 162
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "Zvr",
+        "playerId": "138225860732",
+        "points": 2996612,
+        "rank": 163
+      },
+      {
+        "allianceId": "32221",
+        "allianceName": "NowaPolandia",
+        "allianceSide": "own",
+        "allianceTag": "P2MP",
+        "player": "ddingdongbel",
+        "playerId": "127162753141",
+        "points": 2120906,
+        "rank": 164
+      },
+      {
+        "allianceId": "35432",
+        "allianceName": "DEADZONE",
+        "allianceSide": "opponent",
+        "allianceTag": "DEZN",
+        "player": "DANNXOVER",
+        "playerId": "139869905020",
+        "points": 2016086,
+        "rank": 165
+      }
+    ]
+  },
+  "tab_sha256": {
+    "capture.json": "307bde8a72d8599217b62b4b63d6906e45a70d4cd0b32cb96879cbfc8354dd38",
+    "capture_qa.json": "09353c39d12f980f17406d28404022712b10cfc79867df98db6cd43592a3aefd",
+    "duel_summary.json": "43e5bf23090eaafb44bde5b926ccf5d2707c88c7e59aa20486295dd350dbd08a",
+    "evidence.json": "b9723e255317de2df824b16e3db726cc0c59931d83c7b3ffc293223a06b14f76",
+    "meta.json": "2ebc3e8805f94aa78358b3c1a39bc60bf56e47ebe290fb23f0e217103cdc51a3",
+    "mon.json": "9d1f26785c2a27830bcb7b4c18c534da5c316307de9089473be2d041a90bb427",
+    "thu.json": "1d108587d77254346a62be8df14a1165d28e19345166c0fea06a23a337cf9193",
+    "tue.json": "6b772fc0186a1cb0b3a6ec109ef4f826ff4b8fb95a58b69e5daa73ac77f4a867",
+    "wed.json": "b893008ca866f8b051bf59637336912036498dcc9fc86d5ee2b98387d23702a7",
+    "week_summary.json": "a07d7dac6e626ce0ba3fe6f971c8419d34873859abbb73b572df1cd9094d6581"
+  },
+  "week": "2026-12-05"
+}
