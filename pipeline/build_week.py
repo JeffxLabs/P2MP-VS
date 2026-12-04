@@ -16,6 +16,7 @@ Usage:
   python3 pipeline/build_week.py --all
 """
 import argparse
+from datetime import date, datetime, timedelta, timezone
 import difflib
 import hashlib
 import json
@@ -25,6 +26,8 @@ import unicodedata
 from collections import Counter
 
 from aliases import apply as alias_name
+
+SERVER_TZ = timezone(timedelta(hours=-2))
 
 PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(PIPELINE_DIR)
@@ -45,6 +48,10 @@ def name_key(name):
     return "".join(ch for ch in unicodedata.normalize("NFKC", name or "") if ch.isalnum()).casefold()
 
 
+def fold_key(k):
+    return (k or "").replace("0", "o").replace("1", "l").replace("i", "l")
+
+
 def load(path, default=None):
     if not os.path.exists(path):
         return default
@@ -59,11 +66,18 @@ def tier_of(points):
     return "passenger"
 
 
-def match_to_weekly(rows, weekly_by_key, weekly_rows):
-    """Map each daily row to a weekly-board player key: exact letter/digit core first, then the
-    most similar name in the same alliance whose weekly total can contain the day's points."""
+def match_to_weekly(rows, weekly_by_key, weekly_rows, weekly_by_pid=None):
+    """Map each daily row to a weekly-board player key: exact player_id first (when both have IDs),
+    then exact letter/digit core, then the most similar name in the same alliance whose weekly total
+    can contain the day's points."""
     out = {}
     for r in rows:
+        pid = str(r.get("player_id") or "").strip()
+        if pid and weekly_by_pid and pid in weekly_by_pid:
+            wk_key = name_key(weekly_by_pid[pid]["player"])
+            if wk_key:
+                out[r["rank"]] = wk_key
+                continue
         k = name_key(r["player"])
         if k and k in weekly_by_key:
             out[r["rank"]] = k
@@ -122,7 +136,7 @@ def build(week_id, profile, opp_server=None):
                 cur = agg.get(k)
                 pts = r.get("points") or 0
                 if cur is None:
-                    agg[k] = {
+                    item = {
                         "player": r["player"],
                         "points": pts,
                         "alliance": r.get("alliance", ""),
@@ -130,10 +144,15 @@ def build(week_id, profile, opp_server=None):
                         "alliance_name": r.get("alliance_name", ""),
                         "raw": "synthesized_from_days",
                     }
+                    if r.get("player_id"):
+                        item["player_id"] = str(r["player_id"])
+                    agg[k] = item
                 else:
                     cur["points"] += pts
                     if len(r["player"]) >= len(cur["player"]):
                         cur["player"] = r["player"]
+                    if r.get("player_id") and not cur.get("player_id"):
+                        cur["player_id"] = str(r["player_id"])
                     for fld in ("alliance", "alliance_tag", "alliance_name"):
                         if r.get(fld):
                             cur[fld] = r[fld]
@@ -216,12 +235,16 @@ def build(week_id, profile, opp_server=None):
     # ---- players (both alliances, keyed on the weekly board)
     weekly = boards["week"]
     weekly_by_key = {name_key(r["player"]): r for r in weekly if r["player"]}
-    day_maps = {d: match_to_weekly(boards[d], weekly_by_key, weekly) for d in DAYS}
+    weekly_by_pid = {str(r["player_id"]).strip(): r for r in weekly if r.get("player_id")}
+    day_maps = {d: match_to_weekly(boards[d], weekly_by_key, weekly, weekly_by_pid=weekly_by_pid) for d in DAYS}
     players = {}
     for r in weekly:
         k = name_key(r["player"]) or f"#{r['rank']}"
-        players[k] = {"key": k, "player": r["player"], "tag": r["alliance_tag"], "alliance": r["alliance_name"],
-                      "weekly_points": r["points"] or 0, "weekly_rank": r["rank"], "days": {}}
+        p_entry = {"key": k, "player": r["player"], "tag": r["alliance_tag"], "alliance": r["alliance_name"],
+                   "weekly_points": r["points"] or 0, "weekly_rank": r["rank"], "days": {}}
+        if r.get("player_id"):
+            p_entry["player_id"] = str(r["player_id"]).strip()
+        players[k] = p_entry
     for d in DAYS:
         tag_rank = Counter()
         for r in boards[d]:
@@ -233,12 +256,115 @@ def build(week_id, profile, opp_server=None):
                 p = players[k] = {"key": k, "player": r["player"], "tag": r["alliance_tag"],
                                   "alliance": r["alliance_name"], "weekly_points": 0, "weekly_rank": None,
                                   "days": {}, "not_on_weekly": True}
+            if r.get("player_id") and not p.get("player_id"):
+                p["player_id"] = str(r["player_id"]).strip()
             p["days"][d] = {"points": r["points"] or 0, "rank": r["rank"],
                             "alliance_rank": tag_rank[r["alliance_tag"]], "tag": r["alliance_tag"]}
 
+    # ---- optional full alliance roster merge (includes 0-point members and mid-week join metadata)
+    roster_doc = load(os.path.join(wdir, "roster.json"), None)
+    roster_members = (roster_doc or {}).get("members") or []
+    roster_snap_days = []
+    manual_new = {name_key(x) for x in meta_over.get("new_members", [])}
+    if roster_members:
+        mon_date = date.fromisoformat(week_id) - timedelta(days=5)
+        mon_start_ms = int(datetime(mon_date.year, mon_date.month, mon_date.day, tzinfo=SERVER_TZ).timestamp() * 1000)
+        daily_snaps = (roster_doc or {}).get("daily_snapshots") or {}
+        roster_snap_days = [d for d in DAYS if d in daily_snaps]
+
+        home_by_pid = {p["player_id"]: k for k, p in players.items() if p["tag"] == home and p.get("player_id")}
+        home_by_key = {k: k for k, p in players.items() if p["tag"] == home}
+        matched_home_keys = set()
+
+        for idx, rm in enumerate(roster_members):
+            pid = str(rm.get("player_id") or "").strip()
+            raw_name = str(rm.get("player") or "")
+            canon_name = alias_name(raw_name, f"[{home}] {profile['home_name']}")
+            canon_name = meta_over.get("reviewed_aliases", {}).get(home, {}).get(canon_name, canon_name)
+            nk = name_key(canon_name)
+
+            mk = None
+            if pid and pid in home_by_pid:
+                mk = home_by_pid[pid]
+            elif nk and nk in home_by_key:
+                mk = home_by_key[nk]
+            elif nk:
+                fk = fold_key(nk)
+                fold_hits = [hk for hk in home_by_key if hk not in matched_home_keys and fold_key(hk) == fk]
+                if len(fold_hits) == 1:
+                    mk = fold_hits[0]
+
+            if mk is not None:
+                p = players[mk]
+                matched_home_keys.add(mk)
+                p["in_roster"] = True
+                if pid and not p.get("player_id"):
+                    p["player_id"] = pid
+            else:
+                base_k = nk or (f"pid{pid}" if pid else f"member{idx + 1}")
+                new_k = base_k
+                if new_k in players:
+                    cand = f"{base_k}_{pid[-4:]}" if pid else f"{base_k}_{idx + 1}"
+                    while cand in players:
+                        idx += 1
+                        cand = f"{base_k}_{idx}"
+                    new_k = cand
+                p = players[new_k] = {
+                    "key": new_k,
+                    "player": canon_name or raw_name or f"Member {pid or idx + 1}",
+                    "tag": home,
+                    "alliance": profile["home_name"],
+                    "weekly_points": 0,
+                    "weekly_rank": None,
+                    "days": {},
+                    "in_roster": True,
+                    "no_vs_points": True,
+                    **({"player_id": pid} if pid else {}),
+                }
+                matched_home_keys.add(new_k)
+                home_by_key[new_k] = new_k
+                if pid:
+                    home_by_pid[pid] = new_k
+
+            p["roster_rank"] = rm.get("rank")
+            p["power"] = rm.get("power")
+            p["castle_level"] = rm.get("castle_level")
+            p["active_value"] = rm.get("active_value")
+            p["first_seen_day"] = rm.get("first_seen_day")
+            p["seen_days"] = rm.get("seen_days") or []
+            if rm.get("join_at_server"):
+                p["join_at_server"] = rm.get("join_at_server")
+            if rm.get("logout_at_server"):
+                p["logout_at_server"] = rm.get("logout_at_server")
+
+            join_ms = rm.get("join_time_ms")
+            if p["key"] in manual_new or (nk and nk in manual_new):
+                p["new_member"] = True
+                p["new_member_reason"] = "manual"
+            elif isinstance(join_ms, (int, float)) and join_ms > 0:
+                if join_ms >= mon_start_ms:
+                    join_dt = datetime.fromtimestamp(join_ms / 1000.0, tz=SERVER_TZ).date()
+                    p["new_member"] = True
+                    p["joined_day"] = DAYS[min(5, max(0, (join_dt - mon_date).days))]
+                    p["new_member_reason"] = "join_time"
+                else:
+                    p["new_member"] = False
+            elif len(roster_snap_days) >= 2 and rm.get("first_seen_day") and rm.get("first_seen_day") != roster_snap_days[0]:
+                p["new_member"] = True
+                p["joined_day"] = rm["first_seen_day"]
+                p["new_member_reason"] = "first_seen_snapshot"
+            else:
+                p["new_member"] = False
+
+        if len(roster_members) >= 20:
+            for k, p in players.items():
+                if p["tag"] == home and k not in matched_home_keys:
+                    p["not_on_weekly"] = True
+                    p["left_roster"] = True
+
     def finish(tag):
         lst = [p for p in players.values() if p["tag"] == tag]
-        lst.sort(key=lambda p: (bool(p.get("not_on_weekly")), -p["weekly_points"], -p.get("sum_days", 0)))
+        lst.sort(key=lambda p: (bool(p.get("not_on_weekly")), -p["weekly_points"], -p.get("sum_days", 0), p["player"].casefold()))
         total = sum(p["weekly_points"] for p in lst) or 1
         rank = 0
         for p in lst:
@@ -270,6 +396,7 @@ def build(week_id, profile, opp_server=None):
                 st = "mismatch"
             p["check"] = {"diff": diff, "status": st}
             p["tier"] = tier_of(p["weekly_points"])
+            p["new_member"] = bool(p.get("new_member")) or (p["key"] in manual_new)
             p["quota_met"] = p["weekly_points"] >= QUOTA
             p["deficit"] = max(0, QUOTA - p["weekly_points"])
             # Day-to-day consistency: coefficient of variation of the six days (lower = steadier)
@@ -338,7 +465,13 @@ def build(week_id, profile, opp_server=None):
         "home_quota": {"met": sum(1 for p in current if p["quota_met"]),
                        "near": sum(1 for p in current if p["tier"] == "near_quota"),
                        "below": sum(1 for p in current if p["tier"] == "passenger"),
-                       "members": len(current), "left": len(home_members) - len(current)},
+                       "members": len(current), "left": len(home_members) - len(current),
+                       "zero_points": sum(1 for p in current if p["weekly_points"] == 0),
+                       "new_members": sum(1 for p in current if p.get("new_member"))},
+        **({"roster": {"members": len(roster_members),
+                       "source": roster_doc.get("roster_source"),
+                       "captured_at_server": roster_doc.get("updated_at_server"),
+                       "snapshot_days": roster_snap_days}} if roster_members else {}),
         "stages": stages,
         "integrity": integrity,
         "notes": meta_over.get("notes", []),

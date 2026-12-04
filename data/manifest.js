@@ -28,7 +28,7 @@ window.VS_MANIFEST = [
       "2026-10-03T23:28:45-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "b5ab5feb2a"
+    "data_version": "806a941f3e"
   },
   {
     "id": "2026-10-17",
@@ -59,7 +59,7 @@ window.VS_MANIFEST = [
       "2026-10-17T23:20:12-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "8f7d60a0b8"
+    "data_version": "7a23d218bc"
   },
   {
     "id": "2026-10-24",
@@ -90,7 +90,7 @@ window.VS_MANIFEST = [
       "2026-10-24T23:48:00-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "34accbac12"
+    "data_version": "088808a06e"
   },
   {
     "id": "2026-11-14",
@@ -121,7 +121,7 @@ window.VS_MANIFEST = [
       "2026-11-14T22:43:27-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "bcfd3f4b40"
+    "data_version": "57e8e4d0d1"
   },
   {
     "id": "2026-11-21",
@@ -152,7 +152,7 @@ window.VS_MANIFEST = [
       "2026-11-21T23:55:37-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "20409541b9"
+    "data_version": "c73ad96327"
   },
   {
     "id": "2026-11-28",
@@ -183,7 +183,7 @@ window.VS_MANIFEST = [
       "2026-11-28T23:57:57-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "2a8fcc6244"
+    "data_version": "fb101fff41"
   },
   {
     "id": "2026-12-05",
@@ -214,6 +214,6 @@ window.VS_MANIFEST = [
       "2026-12-04T21:09:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "3c5720b2ab"
+    "data_version": "50987293aa"
   }
 ];
