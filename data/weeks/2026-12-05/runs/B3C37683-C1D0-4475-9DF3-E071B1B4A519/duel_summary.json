@@ -1,0 +1,16 @@
+{
+  "bridge_own": {
+    "name": "NowaPolandia",
+    "serverId": "117",
+    "tag": "P2MP",
+    "todayScore": 308831012,
+    "unionId": "32221"
+  },
+  "bridge_opponent": {
+    "name": "DEADZONE",
+    "serverId": "124",
+    "tag": "DEZN",
+    "todayScore": 440308346,
+    "unionId": "35432"
+  }
+}

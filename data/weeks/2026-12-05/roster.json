@@ -5,9 +5,9 @@
   "alliance_tag": "P2MP",
   "alliance_name": "NowaPolandia",
   "roster_source": "query_public_info+memberDic",
-  "updated_at_server": "2026-12-04T21:46:24-02:00",
+  "updated_at_server": "2026-12-04T22:06:02-02:00",
   "member_count": 86,
-  "total_battle_power": 3804988229,
+  "total_battle_power": 3806303160,
   "members": [
     {
       "player_id": "125934411893",
@@ -38,8 +38,8 @@
       "position": 204,
       "join_time_ms": 1787777247003,
       "join_at_server": "2026-08-26T18:47:27-02:00",
-      "logout_time_ms": 1796423727391,
-      "logout_at_server": "2026-12-04T20:35:27-02:00",
+      "logout_time_ms": 1796429039626,
+      "logout_at_server": "2026-12-04T22:03:59-02:00",
       "castle_level": 27,
       "level": 27,
       "battle_power": 86748531,
@@ -122,8 +122,8 @@
       "position": 0,
       "join_time_ms": 1788363393765,
       "join_at_server": "2026-09-02T13:36:33-02:00",
-      "logout_time_ms": 1796423839628,
-      "logout_at_server": "2026-12-04T20:37:19-02:00",
+      "logout_time_ms": 1796429075346,
+      "logout_at_server": "2026-12-04T22:04:35-02:00",
       "castle_level": 26,
       "level": 26,
       "battle_power": 55286176,
@@ -185,12 +185,12 @@
       "position": 0,
       "join_time_ms": 1793286365030,
       "join_at_server": "2026-10-29T13:06:05-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428557379,
+      "logout_at_server": "2026-12-04T21:55:57-02:00",
       "castle_level": 29,
       "level": 29,
-      "battle_power": 78768337,
-      "power": 78768337,
+      "battle_power": 78779137,
+      "power": 78779137,
       "active_value": 1980,
       "server_id": "117",
       "seen_days": [
@@ -374,8 +374,8 @@
       "position": 0,
       "join_time_ms": 1787466574765,
       "join_at_server": "2026-08-23T04:29:34-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428137040,
+      "logout_at_server": "2026-12-04T21:48:57-02:00",
       "castle_level": 26,
       "level": 26,
       "battle_power": 57198174,
@@ -416,8 +416,8 @@
       "position": 0,
       "join_time_ms": 1792497699001,
       "join_at_server": "2026-10-20T10:01:39-02:00",
-      "logout_time_ms": 1796378484384,
-      "logout_at_server": "2026-12-04T08:01:24-02:00",
+      "logout_time_ms": 1796428747733,
+      "logout_at_server": "2026-12-04T21:59:07-02:00",
       "castle_level": 24,
       "level": 24,
       "battle_power": 55524093,
@@ -458,12 +458,12 @@
       "position": 0,
       "join_time_ms": 1791577744289,
       "join_at_server": "2026-10-09T18:29:04-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428762680,
+      "logout_at_server": "2026-12-04T21:59:22-02:00",
       "castle_level": 26,
       "level": 26,
-      "battle_power": 55016426,
-      "power": 55016426,
+      "battle_power": 55022536,
+      "power": 55022536,
       "active_value": 1440,
       "server_id": "117",
       "seen_days": [
@@ -752,8 +752,8 @@
       "position": 0,
       "join_time_ms": 1791238644444,
       "join_at_server": "2026-10-05T20:17:24-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428187383,
+      "logout_at_server": "2026-12-04T21:49:47-02:00",
       "castle_level": 26,
       "level": 26,
       "battle_power": 46911042,
@@ -1046,8 +1046,8 @@
       "position": 0,
       "join_time_ms": 1794671823841,
       "join_at_server": "2026-11-14T13:57:03-02:00",
-      "logout_time_ms": 1796424027691,
-      "logout_at_server": "2026-12-04T20:40:27-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
       "castle_level": 27,
       "level": 27,
       "battle_power": 41814238,
@@ -1186,6 +1186,27 @@
       "first_seen_day": "fri"
     },
     {
+      "player_id": "157173571701",
+      "player": "Apparatchik",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1789271006027,
+      "join_at_server": "2026-09-13T01:43:26-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 34859250,
+      "power": 34859250,
+      "active_value": 650,
+      "server_id": "117",
+      "seen_days": [
+        "fri"
+      ],
+      "first_seen_day": "fri"
+    },
+    {
       "player_id": "126562336885",
       "player": "Bezerkers",
       "rank": 103,
@@ -1221,27 +1242,6 @@
       "battle_power": 34675582,
       "power": 34675582,
       "active_value": 870,
-      "server_id": "117",
-      "seen_days": [
-        "fri"
-      ],
-      "first_seen_day": "fri"
-    },
-    {
-      "player_id": "157173571701",
-      "player": "Apparatchik",
-      "rank": 103,
-      "rank_label": "R3",
-      "position": 0,
-      "join_time_ms": 1789271006027,
-      "join_at_server": "2026-09-13T01:43:26-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
-      "castle_level": 26,
-      "level": 26,
-      "battle_power": 34660095,
-      "power": 34660095,
-      "active_value": 650,
       "server_id": "117",
       "seen_days": [
         "fri"
@@ -1739,13 +1739,13 @@
       "position": 0,
       "join_time_ms": 1796157119785,
       "join_at_server": "2026-12-01T18:31:59-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428947670,
+      "logout_at_server": "2026-12-04T22:02:27-02:00",
       "castle_level": 22,
       "level": 22,
-      "battle_power": 27332217,
-      "power": 27332217,
-      "active_value": 1050,
+      "battle_power": 28424883,
+      "power": 28424883,
+      "active_value": 1070,
       "server_id": "117",
       "seen_days": [
         "fri"
@@ -1760,12 +1760,12 @@
       "position": 0,
       "join_time_ms": 1794841650454,
       "join_at_server": "2026-11-16T13:07:30-02:00",
-      "logout_time_ms": null,
-      "logout_at_server": null,
+      "logout_time_ms": 1796428457908,
+      "logout_at_server": "2026-12-04T21:54:17-02:00",
       "castle_level": 20,
       "level": 20,
-      "battle_power": 18704999,
-      "power": 18704999,
+      "battle_power": 18711199,
+      "power": 18711199,
       "active_value": 1790,
       "server_id": "117",
       "seen_days": [
@@ -1818,7 +1818,7 @@
   ],
   "daily_snapshots": {
     "fri": {
-      "captured_at_server": "2026-12-04T21:46:24-02:00",
+      "captured_at_server": "2026-12-04T22:06:02-02:00",
       "source": "query_public_info+memberDic",
       "member_count": 86,
       "player_ids": [
@@ -1878,9 +1878,9 @@
         "126345265269",
         "126520533109",
         "127483527285",
+        "157173571701",
         "126562336885",
         "126890942581",
-        "157173571701",
         "126357684341",
         "126512701557",
         "128085786741",
@@ -1970,7 +1970,7 @@
           "player": "Kiki008",
           "rank": 103,
           "join_time_ms": 1793286365030,
-          "power": 78768337,
+          "power": 78779137,
           "castle_level": 29
         },
         "127849259125": {
@@ -2061,7 +2061,7 @@
           "player": "Brotherman",
           "rank": 103,
           "join_time_ms": 1791577744289,
-          "power": 55016426,
+          "power": 55022536,
           "castle_level": 26
         },
         "126226915445": {
@@ -2302,6 +2302,13 @@
           "power": 35060097,
           "castle_level": 26
         },
+        "157173571701": {
+          "player": "Apparatchik",
+          "rank": 103,
+          "join_time_ms": 1789271006027,
+          "power": 34859250,
+          "castle_level": 26
+        },
         "126562336885": {
           "player": "Bezerkers",
           "rank": 103,
@@ -2315,13 +2322,6 @@
           "join_time_ms": 1787109170926,
           "power": 34675582,
           "castle_level": 21
-        },
-        "157173571701": {
-          "player": "Apparatchik",
-          "rank": 103,
-          "join_time_ms": 1789271006027,
-          "power": 34660095,
-          "castle_level": 26
         },
         "126357684341": {
           "player": "patryk8619",
@@ -2488,14 +2488,14 @@
           "player": "GOATGANG",
           "rank": 101,
           "join_time_ms": 1796157119785,
-          "power": 27332217,
+          "power": 28424883,
           "castle_level": 22
         },
         "127333703797": {
           "player": "Ginger2",
           "rank": 101,
           "join_time_ms": 1794841650454,
-          "power": 18704999,
+          "power": 18711199,
           "castle_level": 20
         },
         "128195330165": {

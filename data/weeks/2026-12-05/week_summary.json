@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-04T21:46:24-02:00",
+  "captured_at_server": "2026-12-04T22:06:02-02:00",
   "capture_window_server": [
     "2026-12-01T07:01:39-02:00",
-    "2026-12-04T21:46:24-02:00"
+    "2026-12-04T22:06:02-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -35,7 +35,7 @@
       "approximate": false
     },
     "thu": {
-      "at": "2026-12-04T21:46:24-02:00",
+      "at": "2026-12-04T22:06:02-02:00",
       "source": "capture log",
       "approximate": false
     }
@@ -67,7 +67,7 @@
   "roster": {
     "members": 86,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-04T21:46:24-02:00",
+    "captured_at_server": "2026-12-04T22:06:02-02:00",
     "snapshot_days": [
       "fri"
     ]
