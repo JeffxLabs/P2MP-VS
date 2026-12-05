@@ -2333,6 +2333,13 @@
       "rows": 158,
       "unresolved": {},
       "captured_at": "2026-12-04T22:06:02-02:00"
+    },
+    "fri": {
+      "tab": "fri",
+      "capture_mode": "bridge",
+      "rows": 157,
+      "unresolved": {},
+      "captured_at": "2026-12-05T07:00:16-02:00"
     }
   },
   "week": "2026-12-05",
@@ -2341,10 +2348,10 @@
   "ok": true,
   "capture_mode": "bridge",
   "roster": {
-    "count": 86,
+    "count": 81,
     "source": "query_public_info+memberDic",
-    "captured_at": "2026-12-04T22:06:02-02:00",
-    "snapshot_day": "fri",
-    "with_join_time": 86
+    "captured_at": "2026-12-05T07:00:16-02:00",
+    "snapshot_day": "sat",
+    "with_join_time": 81
   }
 }

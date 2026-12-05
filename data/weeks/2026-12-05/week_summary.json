@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-04T22:06:02-02:00",
+  "captured_at_server": "2026-12-05T07:00:16-02:00",
   "capture_window_server": [
     "2026-12-01T07:01:39-02:00",
-    "2026-12-04T22:06:02-02:00"
+    "2026-12-05T07:00:16-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -38,38 +38,44 @@
       "at": "2026-12-04T22:06:02-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "fri": {
+      "at": "2026-12-05T07:00:16-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 7
+    "opp": 9
   },
-  "wins_remaining": 6,
+  "wins_remaining": 4,
   "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 1603663364,
-    "opp": 2386952958
+    "home": 1909735247,
+    "opp": 2843194853
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 56,
-    "near": 1,
-    "below": 29,
-    "members": 86,
-    "left": 5,
+    "met": 61,
+    "near": 4,
+    "below": 16,
+    "members": 81,
+    "left": 10,
     "zero_points": 2,
     "new_members": 2
   },
   "roster": {
-    "members": 86,
+    "members": 81,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-04T22:06:02-02:00",
+    "captured_at_server": "2026-12-05T07:00:16-02:00",
     "snapshot_days": [
-      "fri"
+      "fri",
+      "sat"
     ]
   },
   "stages": [
@@ -177,18 +183,26 @@
       "day": "fri",
       "stage": 5,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 306071883,
+      "opp_points": 456241895,
+      "home_players": 77,
+      "opp_players": 80,
+      "winner": "opp",
+      "margin": 150170012,
+      "home_share": 40.15,
+      "home_top10_share": 23.2,
+      "home_median": 3841447,
+      "mvp_home": {
+        "player": "Austen",
+        "points": 8559439,
+        "rank": 11
+      },
+      "mvp_opp": {
+        "player": "Irek86",
+        "points": 31871743,
+        "rank": 1
+      }
     },
     {
       "day": "sat",
@@ -247,7 +261,7 @@
         "live": false
       },
       "fri": {
-        "rows": 0,
+        "rows": 157,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -275,8 +289,8 @@
       }
     },
     "checksum": {
-      "exact": 172,
-      "left": 5
+      "exact": 167,
+      "left": 10
     },
     "checksum_issues": []
   },

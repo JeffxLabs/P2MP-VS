@@ -58,8 +58,19 @@
       "device": "127.0.0.1:5555",
       "profile": "p2mp",
       "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-05T07:00:14-02:00",
+      "ended_server": "2026-12-05T07:00:16-02:00",
+      "started_utc": "2026-12-05T09:00:14+00:00",
+      "tabs": [
+        "fri"
+      ],
+      "device": "127.0.0.1:5555",
+      "profile": "p2mp",
+      "capture_mode": "bridge"
     }
   ],
   "live_tabs": [],
-  "last_capture_server": "2026-12-04T22:06:02-02:00"
+  "last_capture_server": "2026-12-05T07:00:16-02:00"
 }
