@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "alliance_tag": "P2MP",
+  "alliance_name": "NowaPolandia",
+  "alliance_id": "32221",
+  "server_id": "117",
+  "latest": "data/roster/latest.json",
+  "latest_csv": "data/roster/latest.csv",
+  "updated_at_server": "2026-12-04T21:46:24-02:00",
+  "member_count": 86,
+  "total_battle_power": 3804988229,
+  "history": [
+    "2026-12-04"
+  ]
+}
